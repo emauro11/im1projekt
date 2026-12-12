@@ -1,49 +1,130 @@
 <!DOCTYPE html>
+<!-- Definiert den Dokumenttyp: HTML5 -->
+
 <html lang="de">
+<!-- Definiert Deutsch als Sprache der Webseite -->
 
 <head>
+    <!-- Der Head enthält Informationen über die Webseite.
+         Diese werden nicht direkt auf der Seite angezeigt. -->
+
+    <!-- Ermöglicht die korrekte Darstellung von Sonderzeichen (ä, ö, ü). -->
     <meta charset="UTF-8">
+
+    <!-- Passt die Darstellung an die Bildschirmbreite des Geräts an.
+         Wichtig für Responsive Design. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <!-- Titel der Webseite im Browser-Tab -->
     <title>Fischer Ranger 90</title>
 
+    <!-- Verknüpft die HTML-Datei mit der CSS-Datei.
+     rel (relationship): Definiert die Art der Verknüpfung.
+     stylesheet: Die verlinkte Datei dient der Gestaltung.
+     href: Gibt den relativen Pfad zur CSS-Datei an. -->
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- Verknüpft die HTML-Datei mit der JavaScript-Datei.
+         JavaScript ermöglicht Interaktionen auf der Webseite.
+         defer: Das Skript wird erst nach dem Einlesen des HTML ausgeführt. -->
     <script src="js/script.js" defer></script>
+
 </head>
 
 <body>
+<!-- Der Body enthält den sichtbaren Inhalt der Webseite. -->
 
-<!-- Header -->
+<!-- Der Header enthält das Logo, die Navigation
+     und den Button für den Light-/Dark-Mode. -->
+
 <header>
+
+    <!-- Das Logo ist gleichzeitig ein Link zur Startseite.
+         href definiert das Ziel des Links.
+         class ermöglicht die Gestaltung mit CSS. -->
+    <a href="index.html" class="logo">RANGER 90</a>
+
+    <!-- nav ist ein semantisches HTML-Element
+         und kennzeichnet den Navigationsbereich. -->
+    <nav>
+
+        <!-- Die Klasse active kennzeichnet die aktuelle Seite.
+             aria-current hilft Screenreadern, die aktuelle Seite zu erkennen. -->
+        <a href="index.html" class="active" aria-current="page">Home</a>
+
+        <a href="uebermich.html">Über mich</a>
+
+        <a href="kontakt.html">Kontakt</a>
+
+    </nav>
+
+    <!-- Button zum Wechseln zwischen Light- und Dark-Mode.
+         id: Ermöglicht den Zugriff mit JavaScript.
+         type="button": Definiert einen normalen Button.
+         aria-label: Beschreibt die Funktion für Screenreader. -->
+
+    <button id="theme-toggle" type="button" aria-label="Farbschema wechseln">
+
+        <!-- img: Bindet ein Bild in die Webseite ein.
+             src (source): Gibt den Pfad zur Bilddatei an.
+             SVG: Vektorgrafik, die ohne Qualitätsverlust
+             vergrössert oder verkleinert werden kann.
+             alt="": Leerer Alternativtext, da die Funktion
+             bereits durch aria-label beschrieben wird. -->
+
+        <img src="img/svg/lightmode/mond-l.svg" alt="mond">
+
+    </button>
 
 </header>
 
-<!-- Hauptinhalt -->
+<!-- main enthält den Hauptinhalt der Webseite.
+     Das Element wird hier nur einmal verwendet. -->
+
 <main>
 
-    <!-- Hero -->
+    <!-- HERO -->
+    <!-- Die Hero-Section ist der erste grosse Inhaltsbereich.
+         Hier befinden sich später der Titel, die Berge
+         und der Button "Ski entdecken". -->
+
     <section class="hero">
 
     </section>
 
-    <!-- Technische Daten -->
+
+    <!-- TECHNISCHE DATEN -->
+    <!-- Dieser Abschnitt präsentiert die technischen Daten des Skis.
+         Die ID dient auch als Sprungziel für "Ski entdecken". -->
+
     <section id="technische-daten">
 
     </section>
 
-    <!-- Im Einsatz -->
+
+    <!-- IM EINSATZ -->
+    <!-- Dieser Abschnitt zeigt den Ski in drei verschiedenen
+         Einsatzbereichen: Piste, Powder und Park. -->
+
     <section id="im-einsatz">
 
     </section>
 
-    <!-- Anatomie -->
+
+    <!-- ANATOMIE -->
+    <!-- Dieser Abschnitt erklärt den Aufbau
+         und die verschiedenen Bestandteile des Skis. -->
+
     <section id="anatomie">
 
     </section>
 
 </main>
 
-<!-- Footer -->
+
+
+<!-- Der Footer bildet den unteren Bereich der Webseite. -->
+
 <footer>
 
 </footer>
