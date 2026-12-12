@@ -206,14 +206,114 @@
     </section>
 
 
-
-    <!-- IM EINSATZ -->
-    <!-- Dieser Abschnitt zeigt den Ski in drei verschiedenen
-         Einsatzbereichen: Piste, Powder und Park. -->
-
     <section id="im-einsatz">
 
+        <p class="section-label">Im Einsatz</p>
+        <h2>Drei Terrains, ein Ski</h2>
+
+
+        <!-- Gemeinsamer Container für die drei Einsatzbereiche.
+             Die Anordnung erfolgt später mit CSS Grid. -->
+
+        <div class="terrain-cards">
+
+
+            <!-- PISTE -->
+
+            <!-- article ist ein semantisches HTML-Element.
+                 Es kennzeichnet einen eigenständigen Inhalt,
+                 der auch für sich allein verständlich ist. -->
+
+            <article class="terrain-card">
+
+                <!-- video: Bindet ein Video in die Webseite ein.
+                     controls: Zeigt die Bedienelemente an
+                     (Play, Pause, Lautstärke usw.).
+                     playsinline: Ermöglicht die Wiedergabe
+                     innerhalb der Seite auf mobilen Geräten.
+                     preload="metadata": Lädt zunächst nur
+                     Informationen wie die Dauer des Videos. -->
+
+                <video controls playsinline preload="metadata">
+
+                    <!-- source: Definiert die Videoquelle.
+                         src: Pfad zur Videodatei.
+                         type: Gibt das Dateiformat an. -->
+
+                    <source src="video/piste.mp4" type="video/mp4">
+
+                    <!-- Fallback: Alternativer Inhalt, falls
+                         der Browser das video-Element nicht unterstützt. -->
+
+                    Dein Browser unterstützt dieses Video nicht.
+
+                </video>
+
+                <h3>Piste</h3>
+
+                <p>
+                    Frühmorgens auf frisch präparierter Piste oder
+                    am Nachmittag, wenn sie schön buckelig ist:
+                    Der Ranger 90 fühlt sich überall wohl.
+                    Mit etwas Schwung carvst du sicher durch die
+                    Kurven und gleitest fast über die Buckel hinweg.
+                </p>
+
+            </article>
+
+
+            <!-- POWDER -->
+
+            <article class="terrain-card">
+
+                <video controls playsinline preload="metadata">
+
+                    <source src="video/freeride.mp4" type="video/mp4">
+
+                    Dein Browser unterstützt dieses Video nicht.
+
+                </video>
+
+                <h3>Powder</h3>
+
+                <p>
+                    Frischer Schnee im Oktober, im März oder mitten
+                    im Winter: Sobald Pulverschnee liegt, gibt es
+                    kein Halten mehr. Die Spitze schwimmt auf,
+                    und der Ski gleitet fast von allein. Dive in.
+                </p>
+
+            </article>
+
+
+            <!-- PARK -->
+
+            <article class="terrain-card">
+
+                <video controls playsinline preload="metadata">
+
+                    <source src="video/park.mp4" type="video/mp4">
+
+                    Dein Browser unterstützt dieses Video nicht.
+
+                </video>
+
+                <h3>Park</h3>
+
+                <p>
+                    Für alle, die mal über eine Tube rutschen oder
+                    den ersten 180er wagen wollen.
+                    Der Ski verzeiht kleine Fehler, und dank
+                    aufgebogenem Tail klappt auch mal eine
+                    Landung rückwärts.
+                </p>
+
+            </article>
+
+        </div>
+
     </section>
+
 
 
     <!-- ANATOMIE -->
