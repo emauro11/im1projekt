@@ -83,23 +83,128 @@
 
 <main>
 
-    <!-- HERO -->
-    <!-- Die Hero-Section ist der erste grosse Inhaltsbereich.
-         Hier befinden sich später der Titel, die Berge
-         und der Button "Ski entdecken". -->
+    <!-- Die Hero-Section ist der erste grosse Inhaltsbereich
+         der Startseite. Sie präsentiert das Hauptthema
+         der Webseite. -->
 
     <section class="hero">
 
+        <!-- h1: Hauptüberschrift der Webseite.
+             br (break): Erzeugt einen Zeilenumbruch. -->
+
+        <h1>Fischer<br>Ranger 90</h1>
+
+
+        <!-- Ankerlink: Verlinkt einen Abschnitt
+             innerhalb derselben Webseite.
+
+             Das # verweist auf die ID eines Elements.
+             Hier auf id="technische-daten".
+
+             Die Klasse hero-link ermöglicht später
+             die Gestaltung mit CSS. -->
+
+        <a href="#technische-daten" class="hero-link">
+
+            Ski entdecken
+
+            <!-- SVG-Pfeil als dekoratives Element.
+                 alt="" verhindert, dass der Screenreader
+                 das dekorative Bild zusätzlich vorliest. -->
+
+            <img src="img/svg/lightmode/pfeil-l.svg" alt="">
+
+        </a>
+
     </section>
 
 
-    <!-- TECHNISCHE DATEN -->
-    <!-- Dieser Abschnitt präsentiert die technischen Daten des Skis.
-         Die ID dient auch als Sprungziel für "Ski entdecken". -->
 
     <section id="technische-daten">
 
+        <!-- Einleitung des Abschnitts.
+             h2 ist eine Überschrift der zweiten Hierarchieebene.
+             p (paragraph) definiert einen Textabsatz. -->
+
+        <p class="section-label">Technische Daten</p>
+        <h2>Was drin steckt.</h2>
+
+
+        <!-- div ist ein neutraler Container ohne eigene
+             semantische Bedeutung.
+             Er gruppiert Elemente für die Gestaltung mit CSS. -->
+
+        <div class="ski-details">
+
+
+            <!-- LINKE SPALTE -->
+
+            <div class="ski-details-left">
+
+                <div class="detail-box">
+                    <h3>Länge</h3>
+                    <p>163 cm</p>
+                </div>
+
+                <div class="detail-box">
+                    <h3>Taillierung</h3>
+                    <p>123 / 89 / 113 mm</p>
+                    <p>Tip / Mitte / Tail</p>
+                </div>
+
+                <div class="detail-box">
+                    <h3>Radius</h3>
+                    <p>15 m</p>
+                </div>
+
+            </div>
+
+
+            <!-- SKI IN DER MITTE -->
+
+            <div class="ski-img">
+
+                <!-- alt beschreibt den Inhalt eines Bildes
+                     für Screenreader und wird angezeigt,
+                     wenn das Bild nicht geladen werden kann. -->
+
+                <img src="img/ski-oberseite.png"
+                     alt="Oberseite des Fischer Ranger 90"
+                     class="ski-oberseite">
+
+                <img src="img/ski-unterseite.png"
+                     alt="Unterseite des Fischer Ranger 90"
+                     class="ski-unterseite">
+
+            </div>
+
+
+            <!-- RECHTE SPALTE -->
+
+            <div class="ski-details-right">
+
+                <div class="detail-box">
+                    <h3>Gewicht</h3>
+                    <p>1750 g pro Ski</p>
+                </div>
+
+                <div class="detail-box">
+                    <h3>Profil</h3>
+                    <p>Rocker-Camber-Rocker</p>
+                </div>
+
+                <div class="detail-box">
+                    <h3>Aufbau</h3>
+                    <p>Pappelholz + Titanal</p>
+                    <p>Holzkern, Shaped Ti 0.5</p>
+                </div>
+
+            </div>
+
+        </div>
+
     </section>
+
 
 
     <!-- IM EINSATZ -->
