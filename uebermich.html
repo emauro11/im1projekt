@@ -79,30 +79,127 @@
 
 </header>
 
-
-<!-- ====================================== -->
-<!-- HAUPTINHALT                            -->
-<!-- ====================================== -->
-
 <main>
-
-
-    <!-- ====================================== -->
-    <!-- HERO                                   -->
-    <!-- ====================================== -->
 
     <section class="hero">
 
+        <!-- h1: Hauptüberschrift der Webseite.
+             Jede unserer Seiten hat eine eigene Hauptüberschrift. -->
+
+        <h1>Über mich</h1>
+
+
+        <!-- Ankerlink: Verlinkt einen Abschnitt
+             innerhalb derselben Webseite.
+
+             Das # verweist auf die ID eines Elements.
+             Hier auf id="ueber-mich".
+
+             Die Klasse hero-link wird auch auf der Startseite
+             verwendet. Dadurch kann dieselbe CSS-Gestaltung
+             für beide Seiten übernommen werden. -->
+
+        <a href="#ueber-mich" class="hero-link">
+
+            Mehr über mich
+
+            <!-- Dekorativer SVG-Pfeil.
+                 alt="" verhindert, dass der Screenreader
+                 das dekorative Bild zusätzlich vorliest. -->
+
+            <img src="img/svg/lightmode/pfeil-l.svg" alt="">
+
+        </a>
+
     </section>
-
-
-    <!-- ====================================== -->
-    <!-- ÜBER MICH                              -->
-    <!-- ====================================== -->
+    
 
     <section id="ueber-mich">
 
+        <!-- Gemeinsamer Container für die Fotogalerie.
+             Die Anordnung der fünf Bilder erfolgt später
+             mit CSS Grid. -->
+
+        <div class="fotogalerie">
+
+
+            <!-- figure: Semantisches HTML-Element für
+                 eigenständige Inhalte wie Bilder.
+
+                 figcaption: Bildlegende, die direkt
+                 dem Bild zugeordnet wird.
+
+                 Alle fünf Bilder erhalten dieselbe Klasse,
+                 damit sie gemeinsam gestaltet werden können. -->
+
+
+            <!-- FOTO 1 – KINDHEIT -->
+
+            <figure class="galerie-foto">
+
+                <img src="img/mini-emilie.jpg"
+                     alt="Emilie als Kind auf Ski">
+
+                <figcaption>Skifahren lernen</figcaption>
+
+            </figure>
+
+
+            <!-- FOTO 2 – AUSRÜSTUNG -->
+
+            <figure class="galerie-foto">
+
+                <img src="img/wald.jpeg"
+                     alt="Emilie mit ihrer heutigen Skiausrüstung">
+
+                <figcaption>Meine heutige Ausrüstung</figcaption>
+
+            </figure>
+
+
+            <!-- FOTO 3 – SKILEHRERIN -->
+
+            <figure class="galerie-foto">
+
+                <img src="img/skilehrerin.jpg"
+                     alt="Emilie als Skilehrerin">
+
+                <figcaption>Klassische Skilehrer-Moves</figcaption>
+
+            </figure>
+
+
+            <!-- FOTO 4 – SKIRENNEN -->
+
+            <figure class="galerie-foto">
+
+                <img src="img/skirennen.jpg"
+                     alt="Emilie bei einem Skirennen">
+
+                <figcaption>Meine Skirennkarriere</figcaption>
+
+            </figure>
+
+
+            <!-- FOTO 5 – NACHTSKIFAHREN -->
+
+            <figure class="galerie-foto">
+
+                <img src="img/nachtskifahren.jpg"
+                     alt="Emilie beim Nachtskifahren in Laax">
+
+                <figcaption>Nachtskifahren in Laax</figcaption>
+
+            </figure>
+
+        </div>
+
+
+        <!-- Persönlicher Text und Fakten folgen hier. -->
+
+
     </section>
+
 
 
     <!-- ====================================== -->
