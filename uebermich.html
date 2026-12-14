@@ -112,7 +112,7 @@
         </a>
 
     </section>
-    
+
 
     <section id="ueber-mich">
 
@@ -149,7 +149,7 @@
 
             <figure class="galerie-foto">
 
-                <img src="img/wald.jpeg"
+                <img src="img/wald.jpg"
                      alt="Emilie mit ihrer heutigen Skiausrüstung">
 
                 <figcaption>Meine heutige Ausrüstung</figcaption>
@@ -195,11 +195,41 @@
         </div>
 
 
-        <!-- Persönlicher Text und Fakten folgen hier. -->
+        <!-- Gemeinsamer Container für die vier Fakten.
+     Die Anordnung erfolgt später mit CSS Grid. -->
+
+        <div class="fakten">
+
+            <!-- Die Klasse detail-box wird von der Startseite
+                 übernommen, da die Boxen gleich gestaltet sind.
+
+                 Dadurch können dieselben CSS-Regeln auf
+                 beiden Seiten verwendet werden. -->
+
+            <div class="detail-box">
+                <h3>Studium</h3>
+                <p>Multimedia Production</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>Auf Ski seit</h3>
+                <p>2006</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>Hausberg</h3>
+                <p>La Berra</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>Lieblingsterrain</h3>
+                <p>Piste</p>
+            </div>
+
+        </div>
 
 
     </section>
-
 
 
     <!-- ====================================== -->
@@ -208,7 +238,83 @@
 
     <section id="impressum">
 
+        <!-- Die Klasse section-label wird von den
+             anderen Abschnitten übernommen. -->
+
+        <p class="section-label">Rechtliches</p>
+
+        <h2>Impressum</h2>
+
+
+        <!-- detail-box: Gemeinsame Gestaltung der rosa Boxen.
+
+             impressum-box: Individuelle Gestaltung der
+             grösseren Impressum-Box.
+
+             Beide Klassen werden durch ein Leerzeichen getrennt. -->
+
+        <div class="detail-box impressum-box">
+
+
+            <!-- Gemeinsamer Container für die Adresse
+                 und die Kontaktangaben.
+
+                 Die beiden Bereiche werden später
+                 mit Flexbox nebeneinander angeordnet. -->
+
+            <div class="impressum-angaben">
+
+
+                <!-- VERANTWORTLICH -->
+
+                <div>
+
+                    <h3>Verantwortlich für den Inhalt</h3>
+
+                    <!-- address ist ein semantisches HTML-Element
+                         für Kontaktinformationen.
+
+                         br erzeugt einen Zeilenumbruch. -->
+
+                    <address>
+                        Emilie Mauron<br>
+                        Holzikofenweg 8<br>
+                        3007 Bern<br>
+                        Schweiz
+                    </address>
+
+                </div>
+
+
+                <!-- KONTAKTANGABEN -->
+
+                <div>
+
+                    <p>emilie.mauron@students.fhgr.ch</p>
+
+
+                </div>
+
+            </div>
+
+
+            <!-- Hinweis zum Schulprojekt.
+                 Wird später mit CSS kursiv und zentriert
+                 dargestellt. -->
+
+            <p class="impressum-hinweis">
+                Diese Website ist ein persönliches Schulprojekt
+                und steht in keiner Verbindung zu Fischer,
+                Marker oder anderen Marken. Alle Inhalte,
+                Texte, Bilder und Videos auf dieser Website
+                wurden von Emilie Mauron erstellt,
+                sofern nicht anders angegeben.
+            </p>
+
+        </div>
+
     </section>
+
 
 
 </main>
