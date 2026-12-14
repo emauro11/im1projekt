@@ -1,10 +1,178 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<!-- Definiert den Dokumenttyp: HTML5 -->
+
+<html lang="de">
+<!-- Definiert Deutsch als Sprache der Webseite -->
+
 <head>
+
+    <!-- Der Head enthält Informationen über die Webseite.
+         Diese werden nicht direkt auf der Seite angezeigt. -->
+
+    <!-- Ermöglicht die korrekte Darstellung von Sonderzeichen. -->
     <meta charset="UTF-8">
-    <title>Title</title>
+
+    <!-- Passt die Darstellung an die Bildschirmbreite an.
+         Wichtig für Responsive Design. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titel der Webseite im Browser-Tab -->
+    <title>Über mich | Fischer Ranger 90</title>
+
+    <!-- Verknüpft die HTML-Datei mit der CSS-Datei.
+         Alle drei Seiten verwenden dieselbe CSS-Datei. -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Verknüpft die HTML-Datei mit der JavaScript-Datei.
+         defer: Das Skript wird erst nach dem Einlesen
+         des HTML ausgeführt. -->
+    <script src="js/script.js" defer></script>
+
 </head>
+
+
 <body>
 
+<!-- Der Body enthält den sichtbaren Inhalt der Webseite. -->
+
+<header>
+
+    <!-- Das Logo ist gleichzeitig ein Link zur Startseite. -->
+
+    <a href="index.html" class="logo">RANGER 90</a>
+
+
+    <!-- Hauptnavigation der Webseite.
+         Die Klasse active kennzeichnet die aktuelle Seite.
+         aria-current="page" kennzeichnet die aktuelle
+         Seite auch für Screenreader. -->
+
+    <nav aria-label="Hauptnavigation">
+
+        <a href="index.html">Home</a>
+
+        <a href="uebermich.html" class="active"
+           aria-current="page">Über mich</a>
+
+        <a href="kontakt.html">Kontakt</a>
+
+    </nav>
+
+
+    <!-- Button zum Wechseln zwischen Light- und Dark-Mode.
+         id: Ermöglicht den Zugriff mit JavaScript.
+         type="button": Definiert einen normalen Button.
+         aria-label: Beschreibt die Funktion für Screenreader. -->
+
+    <button id="theme-toggle" type="button"
+            aria-label="Farbschema wechseln">
+
+        <!-- SVG: Vektorgrafik, die ohne Qualitätsverlust
+             vergrössert oder verkleinert werden kann.
+             alt: Alternativtext, der unter anderem angezeigt
+             wird, wenn das Bild nicht geladen werden kann. -->
+
+        <img src="img/svg/lightmode/mond-l.svg" alt="Mond">
+
+    </button>
+
+</header>
+
+
+<!-- ====================================== -->
+<!-- HAUPTINHALT                            -->
+<!-- ====================================== -->
+
+<main>
+
+
+    <!-- ====================================== -->
+    <!-- HERO                                   -->
+    <!-- ====================================== -->
+
+    <section class="hero">
+
+    </section>
+
+
+    <!-- ====================================== -->
+    <!-- ÜBER MICH                              -->
+    <!-- ====================================== -->
+
+    <section id="ueber-mich">
+
+    </section>
+
+
+    <!-- ====================================== -->
+    <!-- IMPRESSUM                              -->
+    <!-- ====================================== -->
+
+    <section id="impressum">
+
+    </section>
+
+
+</main>
+
+
+
+<footer>
+
+    <!-- Dekorative Waldgrafik.
+         Wird später mit CSS eingefügt. -->
+
+    <div class="footer-forest" aria-hidden="true"></div>
+
+
+    <!-- Container für den gesamten Footer-Inhalt.
+         Ermöglicht gemeinsame Abstände und eine
+         einheitliche Breite. -->
+
+    <div class="footer-content">
+
+
+        <!-- Oberer Bereich:
+             Logo und Navigation werden später
+             mit Flexbox nebeneinander angeordnet. -->
+
+        <div class="footer-top">
+
+            <a href="index.html" class="footer-logo">
+                RANGER 90
+            </a>
+
+            <nav class="footer-nav" aria-label="Footer-Navigation">
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="uebermich.html">Über mich</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+
+            </nav>
+
+        </div>
+
+
+        <!-- Unterer Bereich:
+             Copyright und Impressum-Link werden
+             später mit Flexbox angeordnet. -->
+
+        <div class="footer-bottom">
+
+            <p>&copy; 2026 Emilie Mauron</p>
+
+            <a href="uebermich.html#impressum">Impressum</a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
 </body>
+
 </html>

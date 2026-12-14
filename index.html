@@ -16,7 +16,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- Titel der Webseite im Browser-Tab -->
-    <title>Fischer Ranger 90</title>
+    <title>Home | Fischer Ranger 90</title>
 
     <!-- Verknüpft die HTML-Datei mit der CSS-Datei.
      rel (relationship): Definiert die Art der Verknüpfung.
@@ -47,7 +47,7 @@
     <!-- nav ist ein semantisches HTML-Element
          und kennzeichnet den Navigationsbereich. -->
 
-    <nav aria-label="Hauptnavigation">>
+    <nav aria-label="Hauptnavigation">
 
         <!-- Die Klasse active kennzeichnet die aktuelle Seite.
              aria-current hilft Screenreadern, die aktuelle Seite zu erkennen. -->
@@ -70,10 +70,11 @@
              src (source): Gibt den Pfad zur Bilddatei an.
              SVG: Vektorgrafik, die ohne Qualitätsverlust
              vergrössert oder verkleinert werden kann.
-             alt="": Leerer Alternativtext, da die Funktion
-             bereits durch aria-label beschrieben wird. -->
+             alt: Alternativtext, der unter anderem angezeigt
+             wird, wenn das Bild nicht geladen werden kann.
+             aria-label beschreibt die Funktion des Buttons. -->
 
-        <img src="img/svg/lightmode/mond-l.svg" alt="mond">
+        <img src="img/svg/lightmode/mond-l.svg" alt="Mond">
 
     </button>
 
@@ -460,36 +461,30 @@
 </main>
 
 
-
 <footer>
 
-    <!-- Dekorativer Wald als Übergang zum Footer.
-         Die Hintergrundgrafik wird später mit CSS eingefügt. -->
+    <!-- Dekorative Waldgrafik.
+         Wird später mit CSS eingefügt. -->
 
     <div class="footer-forest" aria-hidden="true"></div>
 
 
-    <!-- FOOTER-INHALT -->
+    <!-- Container für den gesamten Footer-Inhalt.
+         Ermöglicht gemeinsame Abstände und eine
+         einheitliche Breite. -->
 
     <div class="footer-content">
 
 
-        <!-- OBERER BEREICH -->
+        <!-- Oberer Bereich:
+             Logo und Navigation werden später
+             mit Flexbox nebeneinander angeordnet. -->
 
         <div class="footer-top">
 
-            <!-- Logo und Slogan -->
-
-            <div class="footer-brand">
-
-                <a href="index.html" class="footer-logo">
-                    RANGER 90
-                </a>
-
-            </div>
-
-
-            <!-- Footer-Navigation -->
+            <a href="index.html" class="footer-logo">
+                RANGER 90
+            </a>
 
             <nav class="footer-nav" aria-label="Footer-Navigation">
 
@@ -504,7 +499,9 @@
         </div>
 
 
-        <!-- UNTERER BEREICH -->
+        <!-- Unterer Bereich:
+             Copyright und Impressum-Link werden
+             später mit Flexbox angeordnet. -->
 
         <div class="footer-bottom">
 
