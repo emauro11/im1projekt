@@ -46,7 +46,8 @@
 
     <!-- nav ist ein semantisches HTML-Element
          und kennzeichnet den Navigationsbereich. -->
-    <nav>
+
+    <nav aria-label="Hauptnavigation">>
 
         <!-- Die Klasse active kennzeichnet die aktuelle Seite.
              aria-current hilft Screenreadern, die aktuelle Seite zu erkennen. -->
@@ -345,10 +346,19 @@
                      vom Screenreader nicht vorgelesen,
                      da sie in den Beschreibungen erneut vorkommen. -->
 
-                <span class="ski-number-1" aria-hidden="true">1</span>
-                <span class="ski-number-2" aria-hidden="true">2</span>
-                <span class="ski-numbe-3" aria-hidden="true">3</span>
-                <span class="ski-numbe-4" aria-hidden="true">4</span>
+                <!-- Ein HTML-Element kann mehrere Klassen besitzen.
+     Die Klassen werden durch Leerzeichen getrennt.
+
+     ski-number: Gemeinsame Gestaltung aller Nummern.
+     number-1 bis number-4: Individuelle Positionierung.
+
+     Dadurch wird der CSS-Code übersichtlicher
+     und besser wiederverwendbar. -->
+
+                <span class="ski-number number-1" aria-hidden="true">1</span>
+                <span class="ski-number number-2" aria-hidden="true">2</span>
+                <span class="ski-number number-3" aria-hidden="true">3</span>
+                <span class="ski-number number-4" aria-hidden="true">4</span>
 
             </div>
 
