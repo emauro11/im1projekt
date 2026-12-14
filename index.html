@@ -315,24 +315,199 @@
     </section>
 
 
-
-    <!-- ANATOMIE -->
-    <!-- Dieser Abschnitt erklärt den Aufbau
-         und die verschiedenen Bestandteile des Skis. -->
-
     <section id="anatomie">
 
+        <p class="section-label">Anatomie</p>
+        <h2>Vom Tip bis zum Tail</h2>
+
+
+        <!-- Gemeinsamer Container für das Skibild,
+             die Nummern und die vier Beschreibungen. -->
+
+        <div class="anatomie-card">
+
+
+            <!-- SKI MIT NUMMERN -->
+
+            <div class="anatomie-ski">
+
+                <img src="img/ski-oberseite.png"
+                     alt="Fischer Ranger 90">
+
+                <!-- span ist ein neutrales Inline-Element.
+                     Es ermöglicht die individuelle Gestaltung
+                     eines kurzen Textes oder einer Zahl.
+
+                     Die Nummern werden später mit CSS
+                     auf dem Skibild positioniert.
+
+                     aria-hidden="true": Die Nummern werden
+                     vom Screenreader nicht vorgelesen,
+                     da sie in den Beschreibungen erneut vorkommen. -->
+
+                <span class="ski-number-1" aria-hidden="true">1</span>
+                <span class="ski-number-2" aria-hidden="true">2</span>
+                <span class="ski-numbe-3" aria-hidden="true">3</span>
+                <span class="ski-numbe-4" aria-hidden="true">4</span>
+
+            </div>
+
+
+            <!-- BESCHREIBUNGEN -->
+
+            <!-- Gemeinsamer Container für die vier Beschreibungen.
+                 Die Anordnung erfolgt später mit CSS Grid. -->
+
+            <div class="anatomie-details">
+
+
+                <!-- 01 TIP -->
+
+                <div class="anatomie-detail">
+
+                    <p class="anatomie-number">01</p>
+
+                    <h3>Tip</h3>
+
+                    <p>
+                        Vorne ist der Ski früh aufgebogen.
+                        So gleitet die Spitze
+                        im Pulverschnee nach oben, und der Ski
+                        lässt sich leicht andrehen.
+                        Breite am Tip: 123 mm.
+                    </p>
+
+                </div>
+
+
+                <!-- 02 MITTE -->
+
+                <div class="anatomie-detail">
+
+                    <p class="anatomie-number">02</p>
+
+                    <h3>Mitte</h3>
+
+                    <p>
+                        Die Mitte ist das Herz des Skis:
+                        Unter der Bindung hat er Camber für
+                        sicheren Kantengriff auf der Piste,
+                        und eine Titanal-Schicht
+                        sorgt für Ruhe und Stabilität.
+                        Die Taille misst 89 mm.
+                    </p>
+
+                </div>
+
+
+                <!-- 03 BINDUNG -->
+
+                <div class="anatomie-detail">
+
+                    <p class="anatomie-number">03</p>
+
+                    <h3>Bindung</h3>
+
+                    <p>
+                        Montiert ist die Marker Squire 11,
+                        eine leichte und kompakte Freeride-Bindung.
+                        Mit nur 24 mm Standhöhe fühlt
+                        sich der Ski sehr direkt an.
+                        Der Auslösewert lässt sich von 3 bis 11
+                        einstellen, und dank GripWalk passen
+                        auch Skischuhe mit Profilsohle.
+                    </p>
+
+                </div>
+
+
+                <!-- 04 TAIL -->
+
+                <div class="anatomie-detail">
+
+                    <p class="anatomie-number">04</p>
+
+                    <h3>Tail</h3>
+
+                    <p>
+                        Auch das Tail ist leicht aufgebogen
+                        und läuft schmaler zu (113 mm).
+                        So löst sich der Ski am Ende des Schwungs
+                        sanft und kontrolliert.
+                        Der Kern aus Pappelholz macht ihn leicht
+                        und trotzdem lebendig.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
     </section>
+
 
 </main>
 
 
 
-<!-- Der Footer bildet den unteren Bereich der Webseite. -->
-
 <footer>
 
+    <!-- Dekorativer Wald als Übergang zum Footer.
+         Die Hintergrundgrafik wird später mit CSS eingefügt. -->
+
+    <div class="footer-forest" aria-hidden="true"></div>
+
+
+    <!-- FOOTER-INHALT -->
+
+    <div class="footer-content">
+
+
+        <!-- OBERER BEREICH -->
+
+        <div class="footer-top">
+
+            <!-- Logo und Slogan -->
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    RANGER 90
+                </a>
+
+            </div>
+
+
+            <!-- Footer-Navigation -->
+
+            <nav class="footer-nav" aria-label="Footer-Navigation">
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="uebermich.html">Über mich</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+
+            </nav>
+
+        </div>
+
+
+        <!-- UNTERER BEREICH -->
+
+        <div class="footer-bottom">
+
+            <p>&copy; 2026 Emilie Mauron</p>
+
+            <a href="uebermich.html#impressum">Impressum</a>
+
+        </div>
+
+    </div>
+
 </footer>
+
 
 </body>
 
