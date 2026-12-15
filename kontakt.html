@@ -1,10 +1,381 @@
 <!DOCTYPE html>
-<html lang="en">
+<!-- Definiert den Dokumenttyp: HTML5 -->
+
+<html lang="de">
+<!-- Definiert Deutsch als Sprache der Webseite -->
+
 <head>
+
+    <!-- Der Head enthält Informationen über die Webseite.
+         Diese werden nicht direkt auf der Seite angezeigt. -->
+
+    <!-- Ermöglicht die korrekte Darstellung von Sonderzeichen. -->
     <meta charset="UTF-8">
-    <title>Title</title>
+
+    <!-- Passt die Darstellung an die Bildschirmbreite an.
+         Wichtig für Responsive Design. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titel der Webseite im Browser-Tab -->
+    <title>Kontakt | Fischer Ranger 90</title>
+
+    <!-- Verknüpft die HTML-Datei mit der CSS-Datei.
+         Alle drei Seiten verwenden dieselbe CSS-Datei. -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Verknüpft die HTML-Datei mit der JavaScript-Datei.
+         defer: Das Skript wird erst nach dem Einlesen
+         des HTML ausgeführt. -->
+    <script src="js/script.js" defer></script>
+
 </head>
+
+
 <body>
 
+<!-- Der Body enthält den sichtbaren Inhalt der Webseite. -->
+
+<header>
+
+    <!-- Das Logo ist gleichzeitig ein Link zur Startseite. -->
+
+    <a href="index.html" class="logo">RANGER 90</a>
+
+
+    <!-- Hauptnavigation der Webseite.
+         Die Klasse active kennzeichnet die aktuelle Seite.
+         aria-current="page" kennzeichnet die aktuelle
+         Seite auch für Screenreader. -->
+
+    <nav aria-label="Hauptnavigation">
+
+        <a href="index.html">Home</a>
+
+        <a href="uebermich.html">Über mich</a>
+
+        <a href="kontakt.html" class="active"
+           aria-current="page">Kontakt</a>
+
+    </nav>
+
+
+    <!-- Button zum Wechseln zwischen Light- und Dark-Mode.
+         id: Ermöglicht den Zugriff mit JavaScript.
+         type="button": Definiert einen normalen Button.
+         aria-label: Beschreibt die Funktion für Screenreader. -->
+
+    <button id="theme-toggle" type="button"
+            aria-label="Farbschema wechseln">
+
+        <!-- SVG: Vektorgrafik, die ohne Qualitätsverlust
+             vergrössert oder verkleinert werden kann.
+             alt: Alternativtext, der unter anderem angezeigt
+             wird, wenn das Bild nicht geladen werden kann. -->
+
+        <img src="img/svg/lightmode/mond-l.svg" alt="Mond">
+
+    </button>
+
+</header>
+
+
+<main>
+
+    <section class="hero">
+
+        <!-- h1: Hauptüberschrift der Webseite. -->
+
+        <h1>Kontakt</h1>
+
+
+        <!-- Ankerlink: Führt direkt zum Kontaktformular
+             innerhalb derselben Webseite.
+
+             Das # verweist auf die ID des Zielabschnitts.
+
+             Die Klasse hero-link wird auf allen drei
+             Seiten verwendet und ermöglicht eine
+             einheitliche Gestaltung mit CSS. -->
+
+        <a href="#kontaktformular" class="hero-link">
+
+            Zum Formular
+
+            <!-- Dekorativer SVG-Pfeil.
+                 alt="" verhindert, dass der Screenreader
+                 das dekorative Bild zusätzlich vorliest. -->
+
+            <img src="img/svg/lightmode/pfeil-l.svg" alt="">
+
+        </a>
+
+    </section>
+
+
+    <section id="kontaktformular">
+
+        <!-- TEXTBEREICH -->
+
+        <!-- Gemeinsamer Container für den Einführungstext.
+             Der Text und das Formular werden später
+             mit CSS nebeneinander angeordnet. -->
+
+        <div class="kontakt-text">
+
+            <!-- Die Klasse section-label wird von den
+                 anderen Seiten übernommen. -->
+
+            <p class="section-label">Kontakt</p>
+
+            <h2>Schreib mir!</h2>
+
+            <p>
+                Du hast eine Frage zum Ranger 90, einen Skitipp
+                oder eine Skianekdote, die du teilen möchtest?
+                Oder einfach Lust auf einen gemeinsamen Skitag?
+                Schreib mir über das Formular, ich melde mich
+                so schnell wie möglich.
+            </p>
+
+            <p>Felder mit * sind Pflichtfelder.</p>
+
+        </div>
+
+
+        <!-- KONTAKTFORMULAR -->
+
+        <!-- Das Formular basiert auf der Unterrichtsübung
+             "10-project-museum".
+
+             form: Semantisches HTML-Element für ein Formular.
+
+             method="post": Die eingegebenen Daten werden
+             bei einer normalen Übermittlung nicht in der
+             URL angezeigt.
+
+             Die tatsächliche Übermittlung wird später
+             mit JavaScript verhindert, da es sich um
+             ein Demonstrationsformular handelt. -->
+
+        <form class="contact-form" method="post">
+
+
+            <!-- NAME -->
+
+            <!-- Gemeinsamer Container für Label und Eingabefeld.
+                 Die Klasse formularfeld wird für alle vier
+                 Formularfelder verwendet. -->
+
+            <div class="formularfeld">
+
+                <!-- label: Beschriftung eines Formularfeldes.
+                     for verweist auf die ID des Eingabefeldes.
+                     Dadurch sind Label und Eingabefeld
+                     miteinander verbunden. -->
+
+                <label for="name">Name *</label>
+
+                <!-- input: Einzeiliges Eingabefeld.
+                     type="text": Ermöglicht die Eingabe von Text.
+                     id: Eindeutige Identifikation des Elements.
+                     name: Bezeichnung des Feldes bei der Übermittlung.
+                     placeholder: Beispieltext im leeren Eingabefeld.
+                     required: Definiert das Feld als Pflichtfeld. -->
+
+                <input type="text"
+                       id="name"
+                       name="name"
+                       placeholder="Vor- und Nachname"
+                       required>
+
+            </div>
+
+
+            <!-- E-MAIL -->
+
+            <div class="formularfeld">
+
+                <label for="email">E-Mail *</label>
+
+                <!-- type="email": Der Browser überprüft,
+                     ob die Eingabe dem Format einer
+                     E-Mail-Adresse entspricht. -->
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="name@beispiel.ch"
+                       required>
+
+            </div>
+
+
+            <!-- BETREFF -->
+
+            <div class="formularfeld">
+
+                <label for="betreff">Betreff</label>
+
+                <!-- Ohne required ist das Feld freiwillig. -->
+
+                <input type="text"
+                       id="betreff"
+                       name="betreff"
+                       placeholder="Worum geht’s?">
+
+            </div>
+
+
+            <!-- NACHRICHT -->
+
+            <div class="formularfeld">
+
+                <label for="nachricht">Nachricht *</label>
+
+                <!-- textarea: Mehrzeiliges Eingabefeld.
+                     rows: Definiert die anfänglich sichtbare
+                     Anzahl Textzeilen.
+                     Die genaue Grösse wird später mit CSS
+                     festgelegt. -->
+
+                <textarea id="nachricht"
+                          name="nachricht"
+                          rows="5"
+                          placeholder="Deine Nachricht an mich …"
+                          required></textarea>
+
+            </div>
+
+
+            <!-- ABSENDEN -->
+
+            <!-- type="submit": Löst das Absenden des Formulars aus.
+                 Der Browser überprüft vorher die Pflichtfelder
+                 und das Format der E-Mail-Adresse.
+
+                 Die Bestätigungsnachricht wird später
+                 mit JavaScript angezeigt. -->
+
+            <button type="submit" class="button">
+
+                Nachricht senden
+
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- ====================================== -->
+    <!-- BESTÄTIGUNGSNACHRICHT                   -->
+    <!-- ====================================== -->
+
+    <!-- dialog: Semantisches HTML-Element für
+         Dialogfenster und Overlays.
+
+         Das Dialogfenster ist standardmässig geschlossen.
+
+         Es wird später mit JavaScript nach dem
+         Absenden des Formulars geöffnet.
+
+         id: Ermöglicht den Zugriff mit JavaScript.
+
+         aria-labelledby: Verknüpft das Dialogfenster
+         mit seiner Überschrift. -->
+
+    <dialog id="bestaetigung"
+            aria-labelledby="bestaetigung-titel">
+
+        <!-- Gemeinsamer Container für die Texte.
+             Ermöglicht später die zentrierte Anordnung
+             mit Flexbox. -->
+
+        <div class="bestaetigung-text">
+
+            <!-- Die Klasse section-label wird von den
+                 anderen Seiten übernommen. -->
+
+            <p class="section-label">Nachricht gesendet</p>
+
+            <h2 id="bestaetigung-titel">Danke!</h2>
+
+            <p>
+                Ich melde mich so schnell wie möglich bei dir.
+                Bis bald auf der Piste!
+            </p>
+
+        </div>
+
+
+        <!-- Dekorative Waldgrafik.
+             Die Klasse footer-forest wird vom Footer
+             übernommen, da dieselbe Grafik verwendet wird. -->
+
+        <div class="footer-forest" aria-hidden="true"></div>
+
+    </dialog>
+
+
+</main>
+
+
+
+<footer>
+
+    <!-- Dekorative Waldgrafik.
+         Wird später mit CSS eingefügt. -->
+
+    <div class="footer-forest" aria-hidden="true"></div>
+
+
+    <!-- Container für den gesamten Footer-Inhalt.
+         Ermöglicht gemeinsame Abstände und eine
+         einheitliche Breite. -->
+
+    <div class="footer-content">
+
+
+        <!-- Oberer Bereich:
+             Logo und Navigation werden später
+             mit Flexbox nebeneinander angeordnet. -->
+
+        <div class="footer-top">
+
+            <a href="index.html" class="footer-logo">
+                RANGER 90
+            </a>
+
+            <nav class="footer-nav" aria-label="Footer-Navigation">
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="uebermich.html">Über mich</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+
+            </nav>
+
+        </div>
+
+
+        <!-- Unterer Bereich:
+             Copyright und Impressum-Link werden
+             später mit Flexbox angeordnet. -->
+
+        <div class="footer-bottom">
+
+            <p>&copy; 2026 Emilie Mauron</p>
+
+            <a href="uebermich.html#impressum">Impressum</a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
 </body>
+
 </html>
