@@ -1,0 +1,36 @@
+/* ALLGEMEINE GRUNDEINSTELLUNGEN */
+
+/* Entfernt die voreingestellten Abstände des Browsers.
+   Padding und Rahmen werden in die Grösse eines
+   Elements eingerechnet. */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Ermöglicht sanftes Scrollen bei Ankerlinks. */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ALLGEMEINE GESTALTUNG */
+
+/* Legt die Schriftart für die gesamte Webseite fest. */
+
+body {
+    font-family: var(--font-main);
+}
+
+
+/* Übernimmt die Schriftart auch für Buttons
+   und Eingabefelder des Kontaktformulars. */
+
+button,
+input,
+textarea {
+    font-family: inherit;
+}
