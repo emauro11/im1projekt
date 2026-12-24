@@ -513,14 +513,21 @@ header nav a.active {
 
 #technische-daten {
     background-color: var(--bg-color-2);
-    padding: 3.75rem 7.5rem;
+    min-height: 100vh;
+    padding: 2rem 5rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .ski-details {
     display: flex;
-    justify-content: center;
-    align-items: center;
+    justify-content: space-between;
+    align-items: stretch;
     gap: 2rem;
+    width: 100%;
+    max-width: 79.5rem;
 }
 
 
@@ -538,7 +545,6 @@ header nav a.active {
     flex: 1 1 23.75rem;
     max-width: 23.75rem;
     min-width: 0;
-    min-height: 43.25rem;
 }
 
 .ski-details-left {
@@ -623,12 +629,16 @@ header nav a.active {
 /* Positioniert beide Ski-Abbildungen
    übereinander in der mittleren Spalte. */
 
+/* Die Grösse der Ski passt sich
+   der sichtbaren Bildschirmhöhe an. */
+
 .ski-img {
     position: relative;
-    flex: 1 1 27.45rem;
-    max-width: 27.45rem;
+    flex: 1 1 15rem;
+    max-width: 15rem;
     min-width: 0;
-    height: 62.5rem;
+    height: 95vh;
+    max-height: 45rem;
 }
 
 .ski-img img {
