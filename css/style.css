@@ -420,12 +420,11 @@ header nav a.active {
 
 /* BERGE */
 
-/* Die Position der Berge passt sich
-   der Höhe der Hero-Section an.
+/* Die Berge beginnen am oberen Rand der Hero-Section.
    Das Seitenverhältnis des Bildes bleibt erhalten. */
 
 .hero::before {
-    top: 0%;
+    top: 0;
     bottom: 0;
 
     background-color: var(--theme-accent);
@@ -506,16 +505,170 @@ header nav a.active {
    HOME – index.html
    ========================================= */
 
-
 /* TECHNISCHE DATEN */
 
-/* Abschnittstitel */
+/* Abschnitt mit drei Spalten:
+   technische Daten links und rechts,
+   Ski-Abbildungen in der Mitte. */
 
-/* Anordnung der technischen Daten */
+#technische-daten {
+    background-color: var(--bg-color-2);
+    padding: 3.75rem 7.5rem;
+}
 
-/* Detail-Boxen */
+.ski-details {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
 
-/* Ski-Abbildungen */
+
+/* LINKE UND RECHTE SPALTE */
+
+/* Ordnet die Detail-Boxen untereinander an.
+   Beide Spalten haben die gleiche Mindesthöhe. */
+
+.ski-details-left,
+.ski-details-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    flex: 1 1 23.75rem;
+    max-width: 23.75rem;
+    min-width: 0;
+    min-height: 43.25rem;
+}
+
+.ski-details-left {
+    align-items: flex-start;
+}
+
+.ski-details-right {
+    align-items: flex-end;
+}
+
+/* ABSCHNITTSTITEL */
+
+/* Definiert die Abstände zwischen
+   Eyebrow, Überschrift und Detail-Boxen. */
+
+#technische-daten .section-label {
+    margin-bottom: 0.75rem;
+}
+
+#technische-daten h2 {
+    margin-bottom: 3.75rem;
+}
+
+/* DETAIL-BOXEN */
+
+/* Die Hintergrund- und Textfarben passen sich
+   dem jeweiligen Farbmodus an. */
+
+.detail-box {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+
+    width: 100%;
+    max-width: 21.25rem;
+    min-height: 7.75rem;
+    padding: 0.75rem 1.25rem 0.5rem;
+
+    background-color: var(--box-color);
+    border: 0.125rem solid var(--accent);
+    border-radius: 1.125rem;
+}
+
+
+/* ABSTAND ZWISCHEN DEN BOXEN */
+
+.detail-box + .detail-box {
+    margin-top: 1.25rem;
+}
+
+
+/* BEZEICHNUNG */
+
+/* Verwendet den visuellen Textstil Heading 6. */
+
+.detail-box h3 {
+    font: var(--f-h6);
+    color: var(--box-text);
+    letter-spacing: var(--letter-spacing-h6);
+    text-transform: var(--text-transform-h6);
+}
+
+
+/* TECHNISCHER WERT */
+
+/* Der erste Absatz enthält den Hauptwert
+   und verwendet den Textstil Heading 4. */
+
+.detail-box p:first-of-type {
+    font: var(--f-h4);
+}
+
+
+/* ZUSATZINFORMATIONEN */
+
+.detail-box p {
+    color: var(--text-color);
+}
+
+/* SKI-ABBILDUNGEN */
+
+/* Positioniert beide Ski-Abbildungen
+   übereinander in der mittleren Spalte. */
+
+.ski-img {
+    position: relative;
+    flex: 1 1 27.45rem;
+    max-width: 27.45rem;
+    min-width: 0;
+    height: 62.5rem;
+}
+
+.ski-img img {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+
+    transition: opacity 0.4s ease-out;
+}
+
+
+/* STANDARDZUSTAND */
+
+/* Die Oberseite ist standardmässig sichtbar. */
+
+.ski-oberseite {
+    opacity: 1;
+}
+
+.ski-unterseite {
+    opacity: 0;
+}
+
+
+/* HOVER-ZUSTAND */
+
+/* Beim Hover wird die Unterseite eingeblendet
+   und die Oberseite ausgeblendet. */
+
+.ski-img:hover .ski-oberseite {
+    opacity: 0;
+}
+
+.ski-img:hover .ski-unterseite {
+    opacity: 1;
+}
 
 
 /* IM EINSATZ */
