@@ -272,14 +272,6 @@ textarea {
     font: inherit;
 }
 
-
-/* WIEDERVERWENDBARE ELEMENTE */
-
-/* Kleine Abschnittstitel erhalten die
-   Akzentfarbe des jeweiligen Farbmodus. */
-
-.section-label {
-    color: var(--text-accent);
 }
 
 
