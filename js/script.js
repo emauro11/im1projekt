@@ -1,0 +1,48 @@
+/* LIGHT- UND DARK-MODE */
+
+// Wählt die benötigten HTML-Elemente aus.
+const themeToggle = document.querySelector("#theme-toggle");
+const html = document.querySelector("html");
+const themeIcon = document.querySelector("#theme-toggle img");
+
+// Funktion zum Einstellen des Farbschemas.
+function setTheme(theme) {
+
+    if (theme === "dark") {
+
+        // Aktiviert den Dark-Mode.
+        html.setAttribute("data-theme", "dark");
+        themeIcon.src = "img/svg/darkmode/sonne-d.svg";
+        themeIcon.alt = "Sonne";
+
+    } else {
+
+        // Aktiviert den Light-Mode.
+        html.removeAttribute("data-theme");
+        themeIcon.src = "img/svg/lightmode/mond-l.svg";
+        themeIcon.alt = "Mond";
+
+    }
+
+    // Speichert das gewählte Farbschema im Browser.
+    localStorage.setItem("theme", theme);
+
+}
+
+// Lädt das gespeicherte Farbschema beim Seitenaufruf.
+const savedTheme = localStorage.getItem("theme");
+
+if (savedTheme === "dark") {
+    setTheme("dark");
+}
+
+// Wechselt das Farbschema beim Klick auf den Button.
+themeToggle.addEventListener("click", function() {
+
+    if (html.getAttribute("data-theme") === "dark") {
+        setTheme("light");
+    } else {
+        setTheme("dark");
+    }
+
+});

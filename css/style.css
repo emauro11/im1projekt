@@ -1001,7 +1001,7 @@ footer {
 
 .footer-forest {
     width: 100%;
-    aspect-ratio: 1520 / 204;
+    aspect-ratio: 3024 / 400;
 
     background-color: var(--footer-bg);
 
@@ -1038,19 +1038,6 @@ footer {
     justify-content: space-between;
     align-items: center;
 }
-
-
-/* LOGO UND SLOGAN */
-
-/* Ordnet das Logo und den Slogan
-   untereinander an. */
-
-.footer-brand {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-}
-
 
 /* FOOTER-LOGO */
 
