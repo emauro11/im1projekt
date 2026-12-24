@@ -83,7 +83,7 @@
     --font-main: 'Roboto', sans-serif;
 
 
-    /* TEXTSTILE GEMÄSS FIGMA DESKTOP */
+    /* TEXTSTILE DESKTOP */
 
     /* Reihenfolge:
        Schriftstil, Schriftstärke, Schriftgrösse,
@@ -94,53 +94,28 @@
        700 = Bold
        900 = Black */
 
-
     /* Heading 1 – 140px, Black Italic */
-
     --f-h1: italic 900 8.75rem/95% var(--font-main);
 
-
-    /* Heading 2 – 52px, Black */
-
-    --f-h2: 900 3.25rem/110% var(--font-main);
-
+    /* Heading 2 – 44px, Black */
+    --f-h2: 900 2.75rem/110% var(--font-main);
 
     /* Heading 3 – 32px, Black Italic */
-
     --f-h3: italic 900 2rem/120% var(--font-main);
 
-
-    /* Heading 4 – 28px, Black */
-
-    --f-h4: 900 1.75rem/120% var(--font-main);
-
+    /* Heading 4 – 24px, Black */
+    --f-h4: 900 1.5rem/120% var(--font-main);
 
     /* Heading 5 – 22px, Bold */
-
     --f-h5: 700 1.375rem/120% var(--font-main);
 
-
-    /* Heading 6 – 20px, Bold */
-
-    --f-h6: 700 1.25rem/120% var(--font-main);
-    /* ZUSÄTZLICHE TEXTEIGENSCHAFTEN */
-
-    /* Heading 6 erhält einen Buchstabenabstand von 2px
-       und wird vollständig in Grossbuchstaben dargestellt.
-
-       Diese Eigenschaften sind nicht Bestandteil
-       der CSS-Kurzschreibweise font und werden
-       deshalb separat definiert. */
-
+    /* Heading 6 – 18px, Bold */
+    --f-h6: 700 1.125rem/120% var(--font-main);
     --letter-spacing-h6: 0.125rem;
     --text-transform-h6: uppercase;
 
-
-    /* Paragraph – 22px, Regular */
-
-    --f-paragraph: 400 1.375rem/155% var(--font-main);
-
-}
+    /* Paragraph – 18px, Regular */
+    --f-paragraph: 400 1.125rem/155% var(--font-main);
 
 
 /* DARK-MODE */
@@ -540,7 +515,7 @@ header nav a.active {
 .ski-details-right {
     display: flex;
     flex-direction: column;
-    justify-content: flex-end;
+    justify-content: center;
 
     flex: 1 1 23.75rem;
     max-width: 23.75rem;
@@ -553,6 +528,9 @@ header nav a.active {
 
 .ski-details-right {
     align-items: flex-end;
+
+    /* Gleicht die Höhe des Abschnittstitels aus. */
+    padding-top: 7.25rem;
 }
 
 /* ABSCHNITTSTITEL */
@@ -579,8 +557,8 @@ header nav a.active {
     gap: 0.25rem;
 
     width: 100%;
-    max-width: 21.25rem;
-    min-height: 7.75rem;
+    max-width: 19rem;
+    min-height: 7rem;
     padding: 0.75rem 1.25rem 0.5rem;
 
     background-color: var(--box-color);
@@ -592,7 +570,7 @@ header nav a.active {
 /* ABSTAND ZWISCHEN DEN BOXEN */
 
 .detail-box + .detail-box {
-    margin-top: 1.25rem;
+    margin-top: 1rem;
 }
 
 
@@ -637,7 +615,7 @@ header nav a.active {
     flex: 1 1 15rem;
     max-width: 15rem;
     min-width: 0;
-    height: 95vh;
+    height: calc(100vh - 4rem);
     max-height: 45rem;
 }
 
