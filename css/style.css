@@ -272,23 +272,93 @@ textarea {
     font: inherit;
 }
 
-}
-
 
 /* =========================================
    HEADER UND NAVIGATION
    ========================================= */
 
-/* Header */
 
-/* Logo */
+/* HEADER */
 
-/* Hauptnavigation */
+/* Ordnet Logo, Navigation und Theme-Button
+   horizontal an und zentriert sie vertikal. */
 
-/* Aktiver Navigationslink */
+header {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    padding: 2rem 7.5rem;
+    background-color: var(--bg-color-1);
+}
 
-/* Light-/Dark-Mode-Button */
 
+/* LOGO */
+
+/* Verwendet den Textstil Heading 3 aus Figma.
+   Die Logofarbe passt sich dem Farbmodus an. */
+
+header .logo {
+    font: var(--f-h3);
+    color: var(--theme-accent);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+
+/* HAUPTNAVIGATION */
+
+/* Ordnet die Navigationslinks horizontal an.
+   Der automatische linke Aussenabstand schiebt
+   die Navigation auf die rechte Seite. */
+
+header nav {
+    display: flex;
+    align-items: center;
+    gap: 2.25rem;
+    margin-left: auto;
+    font: var(--f-h5);
+    white-space: nowrap;
+}
+
+
+/* Entfernt die standardmässige Unterstreichung
+   der Navigationslinks. */
+
+header nav a {
+    text-decoration: none;
+}
+
+/* AKTIVER NAVIGATIONSLINK */
+
+/* Kennzeichnet die aktuell geöffnete Seite
+   durch die Akzentfarbe und eine Unterstreichung. */
+
+header nav a.active {
+    color: var(--theme-accent);
+    text-decoration: underline;
+}
+
+
+/* LIGHT-/DARK-MODE-BUTTON */
+
+/* Erstellt einen runden Button und zentriert
+   das SVG-Symbol horizontal und vertikal. */
+
+#theme-toggle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 2.25rem;
+    height: 2.25rem;
+    flex-shrink: 0;
+
+    background-color: var(--theme-accent);
+    border: none;
+    border-radius: 50%;
+
+    cursor: pointer;
+}
 
 /* =========================================
    HERO-SECTION
