@@ -420,26 +420,27 @@ header nav a.active {
 
 /* BERGE */
 
-/* Die Berge übernehmen die Akzentfarbe
-   des jeweiligen Farbmodus. */
+/* Die Position der Berge passt sich
+   der Höhe der Hero-Section an.
+   Das Seitenverhältnis des Bildes bleibt erhalten. */
 
 .hero::before {
-    top: 11rem;
-    height: 53.1875rem;
+    top: 0%;
+    bottom: 0;
 
     background-color: var(--theme-accent);
     mask-image: url("../img/berge.png");
+    mask-size: 100% auto;
 }
-
 
 /* SCHNEEFLOCKEN */
 
-/* Die Schneeflocken erzeugen einen Übergang
-   zum Hintergrund des nächsten Abschnitts. */
+/* Die Höhe der Schneeflocken passt sich
+   der Höhe der Hero-Section an. */
 
 .hero::after {
     bottom: 0;
-    height: 19.125rem;
+    height: 35%;
 
     background-color: var(--bg-color-2);
     mask-image: url("../img/flocken.png");
