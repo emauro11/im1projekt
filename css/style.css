@@ -16,18 +16,54 @@
 
 :root {
 
-    /* Farben gemäss Figma */
+    /* FARBEN GEMÄSS FIGMA */
 
-    --primary: #C8007A;       /* Primärfarbe */
-    --accent: #FA94CE;        /* Akzentfarbe */
 
-    --bg-color-1: #AED0B9;    /* Hintergrund 1 */
-    --bg-color-2: #FFFFFF;    /* Hintergrund 2 */
+    /* FESTE FARBEN */
 
-    --box-color: #FCE1F0;     /* Hintergrund der Boxen */
+    /* Diese Farben bleiben in beiden Farbmodi gleich. */
 
-    --text-color: #253317;    /* Textfarbe */
-    --text-accent: var(--primary); /* Akzentfarbe für Texte */
+    --primary: #C8007A;       /* Dunkelrosa */
+    --accent: #FA94CE;        /* Hellrosa */
+    --white: #FFFFFF;         /* Weiss */
+    --ring-color: #FCE1F0;    /* Ring um Buttons und Nummern */
+
+
+    /* HINTERGRUNDFARBEN */
+
+    --bg-color-1: #AED0B9;    /* Seitenhintergrund */
+    --bg-color-2: #FFFFFF;    /* Abschnittshintergrund */
+    --card-bg: var(--bg-color-2); /* Terrain-Karten */
+
+
+    /* TEXTFARBEN */
+
+    --text-color: #253317;    /* Allgemeine Textfarbe */
+
+    /* Akzentfarbe für Elemente, die ihre Farbe
+       je nach Farbmodus wechseln. */
+
+    --theme-accent: var(--primary);
+
+
+    /* BOXEN */
+
+    --box-color: #FCE1F0;
+    --box-text: var(--primary); /* Hervorgehobene Texte in Boxen */
+
+
+    /* BUTTONS */
+
+    --button-text: var(--white);
+
+
+    /* FOOTER */
+
+    /* Der Footer verwendet ein umgekehrtes Farbschema. */
+
+    --footer-bg: #253317;
+    --footer-logo: var(--accent);
+    --footer-text: #EEF5F0;
 
 
     /* TYPOGRAFIE */
@@ -115,15 +151,38 @@
    Farbmodi gleich und müssen deshalb nicht
    überschrieben werden. */
 
+
 [data-theme="dark"] {
 
-    --bg-color-1: #253317;    /* Hintergrund 1 */
-    --bg-color-2: #36432A;    /* Hintergrund 2 */
+    /* HINTERGRUNDFARBEN */
+
+    --bg-color-1: #253317;
+    --bg-color-2: #36432A;
+    --card-bg: var(--bg-color-1);
+
+
+    /* TEXTFARBEN */
+
+    --text-color: var(--white);
+    --theme-accent: var(--accent);
+
+
+    /* BOXEN */
 
     --box-color: rgba(200, 0, 122, 0.3);
+    --box-text: var(--white);
 
-    --text-color: #FFFFFF;    /* Textfarbe */
-    --text-accent: var(--accent); /* Akzentfarbe für Texte */
+
+    /* BUTTONS */
+
+    --button-text: #253317;
+
+
+    /* FOOTER */
+
+    --footer-bg: #AED0B9;
+    --footer-logo: var(--primary);
+    --footer-text: #253317;
 
 }
 
@@ -171,6 +230,7 @@ h5 {
 
 h6,
 .section-label {
+    color: var(--theme-accent);
     font: var(--f-h6);
     letter-spacing: var(--letter-spacing-h6);
     text-transform: var(--text-transform-h6);
