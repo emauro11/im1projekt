@@ -714,6 +714,7 @@ header nav a.active {
     gap: 1rem;
 
     background-color: var(--card-bg);
+    border: 0.125rem solid var(--accent);
     border-radius: 1.125rem;
     padding: 1.25rem;
 }
@@ -726,18 +727,41 @@ header nav a.active {
 
 .terrain-card video {
     width: 100%;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 3 / 2;
     object-fit: cover;
     border-radius: 0.75rem;
 }
 
+/* TERRAIN-TAGS */
 
-/* KARTENTITEL */
+/* Gestaltet die Kartentitel als abgerundete Tags.
+   Die Farben passen sich dem Farbmodus an. */
 
 .terrain-card h3 {
-    color: var(--theme-accent);
+    align-self: flex-start;
+
+    font: var(--f-h6);
+    letter-spacing: var(--letter-spacing-h6);
+    text-transform: var(--text-transform-h6);
+
+    color: var(--text-color);
+    background-color: var(--box-color);
+
+    border: 0.125rem solid var(--accent);
+    border-radius: 999px;
+    padding: 0.375rem 0.75rem;
+
 }
 
+/* KARTENTEXTE */
+
+/* Richtet den Text im Blocksatz aus.
+   Automatische Silbentrennung verhindert grosse Wortabstände. */
+
+.terrain-card p {
+    text-align: justify;
+    hyphens: auto;
+}
 
 
 /* ANATOMIE */
