@@ -364,14 +364,141 @@ header nav a.active {
    HERO-SECTION
    ========================================= */
 
-/* Gemeinsame Gestaltung der Hero-Sections
-   auf allen drei Seiten */
+/* GEMEINSAME GESTALTUNG */
 
-/* Hintergrund mit Bergen und Schneeflocken */
+/* Zentriert den Titel und den Hero-Link
+   horizontal und vertikal. */
 
-/* Hero-Titel */
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 
-/* Hero-Link */
+    /* Der Header und die Hero-Section füllen
+   gemeinsam mindestens die sichtbare Bildschirmhöhe. */
+
+    min-height: calc(100vh - 6.4rem);
+    gap: 3.75rem;
+    padding-bottom: 2.25rem;
+
+    background-color: var(--bg-color-1);
+
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* HERO-TITEL */
+
+/* Der Titel bleibt in beiden Farbmodi weiss.
+   Der Textschatten passt sich dem Farbmodus an. */
+
+.hero h1 {
+    color: var(--white);
+    text-align: center;
+    text-shadow: 0.4375rem 0.4375rem 0 var(--theme-accent);
+}
+
+/* HINTERGRUND MIT BERGEN UND SCHNEEFLOCKEN */
+
+/* Erstellt zwei dekorative Ebenen (Berge & Schneeflocken)
+   hinter dem Inhalt der Hero-Section. */
+
+.hero::before,
+.hero::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    z-index: -1;
+
+    mask-repeat: no-repeat;
+    mask-size: 100% 100%;
+}
+
+
+/* BERGE */
+
+/* Die Berge übernehmen die Akzentfarbe
+   des jeweiligen Farbmodus. */
+
+.hero::before {
+    top: 11rem;
+    height: 53.1875rem;
+
+    background-color: var(--theme-accent);
+    mask-image: url("../img/berge.png");
+}
+
+
+/* SCHNEEFLOCKEN */
+
+/* Die Schneeflocken erzeugen einen Übergang
+   zum Hintergrund des nächsten Abschnitts. */
+
+.hero::after {
+    bottom: 0;
+    height: 19.125rem;
+
+    background-color: var(--bg-color-2);
+    mask-image: url("../img/flocken.png");
+}
+
+/* HERO-LINK */
+
+/* Gestaltet den Ankerlink als abgerundeten Button. */
+
+.hero-link {
+    display: flex;
+    align-items: center;
+    gap: 0.875rem;
+    padding: 1.25rem 2.75rem;
+
+    font: var(--f-h4);
+    color: var(--button-text);
+    background-color: var(--theme-accent);
+
+    border: 0.25rem solid var(--ring-color);
+    border-radius: 999px;
+
+    text-decoration: none;
+}
+
+
+/* PFEIL */
+
+/* Definiert die Grösse und die Farbe des Pfeils. */
+
+.hero-link img {
+    width: 1.875rem;
+    height: 1.875rem;
+    filter: brightness(0) invert(1);
+}
+
+
+/* PFEIL IM DARK-MODE */
+
+[data-theme="dark"] .hero-link img {
+    content: url("../img/svg/darkmode/pfeil-d.svg");
+    filter: none;
+}
+
+
+/* HOVER-ZUSTAND */
+
+.hero-link:hover,
+.hero-link:focus-visible {
+    background-color: var(--white);
+    color: var(--primary);
+    box-shadow: 0 0 0 0.25rem var(--primary);
+}
+
+.hero-link:hover img,
+.hero-link:focus-visible img {
+    content: url("../img/svg/lightmode/pfeil-l.svg");
+    filter: none;
+}
 
 
 /* =========================================
