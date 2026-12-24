@@ -4,3 +4,123 @@
 
 @import "resets.css";
 @import "fonts.css";
+
+/* CSS-VARIABLEN */
+
+
+/* LIGHT-MODE */
+
+/* :root definiert die globalen CSS-Variablen.
+   Diese können auf allen drei Seiten verwendet werden.
+   Der Light-Mode ist das Standardfarbschema. */
+
+:root {
+
+    /* Farben gemäss Figma */
+
+    --primary: #C8007A;       /* Primärfarbe */
+    --accent: #FA94CE;        /* Akzentfarbe */
+
+    --bg-color-1: #AED0B9;    /* Hintergrund 1 */
+    --bg-color-2: #FFFFFF;    /* Hintergrund 2 */
+
+    --box-color: #FCE1F0;     /* Hintergrund der Boxen */
+
+    --text-color: #253317;    /* Textfarbe */
+
+
+    /* TYPOGRAFIE */
+
+    /* Grundschriftgrösse als Referenz für die Einheit rem.
+       100% entspricht der Standardschriftgrösse des Browsers
+       (normalerweise 16px). */
+
+    font-size: 100%;
+
+
+    /* SCHRIFTFAMILIE */
+
+    /* Roboto ist die Hauptschriftart der Webseite.
+       Sans-serif dient als Ersatzschriftart. */
+
+    --font-main: 'Roboto', sans-serif;
+
+
+    /* TEXTSTILE GEMÄSS FIGMA DESKTOP */
+
+    /* Reihenfolge:
+       Schriftstil, Schriftstärke, Schriftgrösse,
+       Zeilenhöhe und Schriftfamilie.
+
+       Schriftstärken:
+       400 = Regular
+       700 = Bold
+       900 = Black */
+
+
+    /* Heading 1 – 140px, Black Italic */
+
+    --f-h1: italic 900 8.75rem/95% var(--font-main);
+
+
+    /* Heading 2 – 52px, Black */
+
+    --f-h2: 900 3.25rem/110% var(--font-main);
+
+
+    /* Heading 3 – 32px, Black Italic */
+
+    --f-h3: italic 900 2rem/120% var(--font-main);
+
+
+    /* Heading 4 – 28px, Black */
+
+    --f-h4: 900 1.75rem/120% var(--font-main);
+
+
+    /* Heading 5 – 22px, Bold */
+
+    --f-h5: 700 1.375rem/120% var(--font-main);
+
+
+    /* Heading 6 – 20px, Bold */
+
+    --f-h6: 700 1.25rem/120% var(--font-main);
+    /* ZUSÄTZLICHE TEXTEIGENSCHAFTEN */
+
+    /* Heading 6 erhält einen Buchstabenabstand von 2px
+       und wird vollständig in Grossbuchstaben dargestellt.
+
+       Diese Eigenschaften sind nicht Bestandteil
+       der CSS-Kurzschreibweise font und werden
+       deshalb separat definiert. */
+
+    --letter-spacing-h6: 0.125rem;
+    --text-transform-h6: uppercase;
+
+
+    /* Paragraph – 22px, Regular */
+
+    --f-paragraph: 400 1.375rem/155% var(--font-main);
+
+}
+
+
+/* DARK-MODE */
+
+/* Überschreibt die Farbvariablen,
+   sobald der Dark-Mode aktiviert wird.
+   Primärfarbe und Akzentfarbe bleiben in beiden
+   Farbmodi gleich und müssen deshalb nicht
+   überschrieben werden. */
+
+[data-theme="dark"] {
+
+    --bg-color-1: #253317;    /* Hintergrund 1 */
+    --bg-color-2: #36432A;    /* Hintergrund 2 */
+
+    --box-color: rgba(200, 0, 122, 0.3);
+
+    --text-color: #FFFFFF;    /* Textfarbe */
+
+}
