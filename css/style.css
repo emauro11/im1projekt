@@ -983,17 +983,112 @@ header nav a.active {
    FOOTER
    ========================================= */
 
-/* Wald-Grafik */
 
-/* Footer-Inhalt */
+/* HINTERGRUND */
 
-/* Oberer Footer-Bereich */
+/* Der Hintergrund entspricht dem
+   vorhergehenden Abschnitt. */
 
-/* Footer-Logo */
+footer {
+    background-color: var(--bg-color-2);
+}
 
-/* Footer-Navigation */
 
-/* Unterer Footer-Bereich */
+/* WALD-GRAFIK */
+
+/* Verwendet die Tannen-Grafik als Maske.
+   Die Farbe passt sich dem Farbmodus an. */
+
+.footer-forest {
+    width: 100%;
+    aspect-ratio: 1520 / 204;
+
+    background-color: var(--footer-bg);
+
+    mask-image: url("../img/tannen.png");
+    mask-repeat: no-repeat;
+    mask-size: 100% 100%;
+}
+
+
+/* FOOTER-INHALT */
+
+/* Ordnet den oberen und unteren Bereich
+   untereinander an. */
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+
+    padding: 3.5rem 7.5rem 2.5rem;
+
+    background-color: var(--footer-bg);
+    color: var(--footer-text);
+}
+
+
+/* OBERER FOOTER-BEREICH */
+
+/* Ordnet Logo und Navigation nebeneinander an
+   und zentriert sie vertikal. */
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* LOGO UND SLOGAN */
+
+/* Ordnet das Logo und den Slogan
+   untereinander an. */
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+
+/* FOOTER-LOGO */
+
+/* Verwendet den Textstil Heading 3
+   und die spezielle Logofarbe des Footers. */
+
+.footer-logo {
+    font: var(--f-h3);
+    color: var(--footer-logo);
+    text-decoration: none;
+}
+
+
+/* FOOTER-NAVIGATION */
+
+/* Entfernt die Listenpunkte und ordnet
+   die Navigationslinks horizontal an. */
+
+.footer-nav ul {
+    display: flex;
+    gap: 2.25rem;
+    list-style: none;
+}
+
+
+/* UNTERER FOOTER-BEREICH */
+
+/* Ordnet Copyright und Impressum-Link
+   nebeneinander an und fügt eine Trennlinie hinzu. */
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--footer-text);
+}
 
 
 /* =========================================
