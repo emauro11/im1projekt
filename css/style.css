@@ -508,8 +508,8 @@ header nav a.active {
 
 /* LINKE UND RECHTE SPALTE */
 
-/* Ordnet die Detail-Boxen untereinander an.
-   Beide Spalten haben die gleiche Mindesthöhe. */
+    /* Ordnet die Detail-Boxen untereinander an
+       und zentriert den Inhalt vertikal. */
 
 .ski-details-left,
 .ski-details-right {
@@ -530,7 +530,7 @@ header nav a.active {
     align-items: flex-end;
 
     /* Gleicht die Höhe des Abschnittstitels aus. */
-    padding-top: 7.25rem;
+    padding-top: 7.125rem;
 }
 
 /* ABSCHNITTSTITEL */
@@ -543,7 +543,8 @@ header nav a.active {
 }
 
 #technische-daten h2 {
-    margin-bottom: 3.75rem;
+    margin-bottom: 2rem;
+    white-space: nowrap;
 }
 
 /* DETAIL-BOXEN */
