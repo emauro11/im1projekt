@@ -671,9 +671,17 @@ header nav a.active {
 /* Definiert den Hintergrund und die Innenabstände
    des gesamten Abschnitts. */
 
+/* Der Abschnitt füllt mindestens eine Bildschirmhöhe.
+   Der gesamte Inhalt wird vertikal zentriert. */
+
 #im-einsatz {
     background-color: var(--bg-color-1);
-    padding: 5rem 7.5rem;
+    min-height: 100vh;
+    padding: 2rem 7.5rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 
@@ -744,7 +752,7 @@ header nav a.active {
     letter-spacing: var(--letter-spacing-h6);
     text-transform: var(--text-transform-h6);
 
-    color: var(--text-color);
+    color: var(--box-text);
     background-color: var(--box-color);
 
     border: 0.125rem solid var(--accent);
