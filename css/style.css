@@ -27,6 +27,7 @@
     --box-color: #FCE1F0;     /* Hintergrund der Boxen */
 
     --text-color: #253317;    /* Textfarbe */
+    --text-accent: var(--primary); /* Akzentfarbe für Texte */
 
 
     /* TYPOGRAFIE */
@@ -122,5 +123,248 @@
     --box-color: rgba(200, 0, 122, 0.3);
 
     --text-color: #FFFFFF;    /* Textfarbe */
+    --text-accent: var(--accent); /* Akzentfarbe für Texte */
 
 }
+
+/* =========================================
+   ALLGEMEINE GESTALTUNG
+   ========================================= */
+
+
+/* BODY */
+
+/* Definiert die Standardschrift, die Textfarbe
+   und die Hintergrundfarbe der Webseite. */
+
+body {
+    font: var(--f-paragraph);
+    color: var(--text-color);
+    background-color: var(--bg-color-1);
+}
+
+
+/* ÜBERSCHRIFTEN UND TEXTSTILE */
+
+/* Weist den Überschriften die in den
+   CSS-Variablen definierten Textstile zu. */
+
+h1 {
+    font: var(--f-h1);
+}
+
+h2 {
+    font: var(--f-h2);
+}
+
+h3 {
+    font: var(--f-h3);
+}
+
+h4 {
+    font: var(--f-h4);
+}
+
+h5 {
+    font: var(--f-h5);
+}
+
+h6,
+.section-label {
+    font: var(--f-h6);
+    letter-spacing: var(--letter-spacing-h6);
+    text-transform: var(--text-transform-h6);
+}
+
+
+/* LINKS */
+
+/* Links übernehmen die Textfarbe
+   des übergeordneten Elements. */
+
+a {
+    color: inherit;
+}
+
+
+/* BILDER UND VIDEOS */
+
+/* Verhindert, dass Bilder und Videos breiter
+   als ihr übergeordnetes Element werden.
+   Das Seitenverhältnis bleibt erhalten. */
+
+img,
+video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* BUTTONS UND FORMULARFELDER */
+
+/* Übernehmen die Schrift des
+   übergeordneten Elements. */
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+
+/* WIEDERVERWENDBARE ELEMENTE */
+
+/* Kleine Abschnittstitel erhalten die
+   Akzentfarbe des jeweiligen Farbmodus. */
+
+.section-label {
+    color: var(--text-accent);
+}
+
+
+/* =========================================
+   HEADER UND NAVIGATION
+   ========================================= */
+
+/* Header */
+
+/* Logo */
+
+/* Hauptnavigation */
+
+/* Aktiver Navigationslink */
+
+/* Light-/Dark-Mode-Button */
+
+
+/* =========================================
+   HERO-SECTION
+   ========================================= */
+
+/* Gemeinsame Gestaltung der Hero-Sections
+   auf allen drei Seiten */
+
+/* Hintergrund mit Bergen und Schneeflocken */
+
+/* Hero-Titel */
+
+/* Hero-Link */
+
+
+/* =========================================
+   HOME – index.html
+   ========================================= */
+
+
+/* TECHNISCHE DATEN */
+
+/* Abschnittstitel */
+
+/* Anordnung der technischen Daten */
+
+/* Detail-Boxen */
+
+/* Ski-Abbildungen */
+
+
+/* IM EINSATZ */
+
+/* Abschnittstitel */
+
+/* Anordnung der Terrain-Karten */
+
+/* Terrain-Karten */
+
+/* Videos */
+
+
+/* ANATOMIE */
+
+/* Abschnittstitel */
+
+/* Anatomie-Karte */
+
+/* Ski-Abbildung */
+
+/* Nummerierungen auf dem Ski */
+
+/* Beschreibung der Ski-Bestandteile */
+
+
+/* =========================================
+   ÜBER MICH – uebermich.html
+   ========================================= */
+
+
+/* ÜBER MICH */
+
+/* Anordnung des Textes und der Fotogalerie */
+
+/* Fotogalerie */
+
+/* Galerie-Fotos und Bildlegenden */
+
+/* Textbereich */
+
+/* Fakten und Detail-Boxen */
+
+
+/* IMPRESSUM */
+
+/* Abschnittstitel */
+
+/* Impressum-Box */
+
+/* Angaben */
+
+/* Hinweis */
+
+
+/* =========================================
+   KONTAKT – kontakt.html
+   ========================================= */
+
+
+/* KONTAKT */
+
+/* Anordnung des Textes und des Formulars */
+
+/* Textbereich */
+
+/* Kontaktformular */
+
+/* Formularfelder */
+
+/* Absende-Button */
+
+
+/* BESTÄTIGUNGSNACHRICHT */
+
+/* Gestaltung der Bestätigung nach dem
+   Absenden des Kontaktformulars */
+
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+/* Wald-Grafik */
+
+/* Footer-Inhalt */
+
+/* Oberer Footer-Bereich */
+
+/* Footer-Logo */
+
+/* Footer-Navigation */
+
+/* Unterer Footer-Bereich */
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+/* Anpassungen für kleinere Bildschirmgrössen
+   mithilfe von Media Queries */
