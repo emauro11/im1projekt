@@ -1,6 +1,7 @@
 /* SCHRIFTARTEN */
 
 /* Importiert die Schriftart Roboto über Google Fonts.
-   Die Schriftstärken von 100 bis 900 stehen zur Verfügung. */
+   Normale und kursive Schriftstile stehen zur Verfügung.
+   Die Schriftstärken reichen von 100 bis 900. */
 
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
