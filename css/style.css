@@ -974,7 +974,6 @@ header nav a.active {
 /* Dient als Bezugselement für die Bildlegende. */
 
 .galerie-foto {
-    position: relative;
     margin: 0;
     overflow: hidden;
     border-radius: 1.125rem;
@@ -995,23 +994,6 @@ header nav a.active {
 
 .galerie-foto:first-child img {
     aspect-ratio: 600 / 340;
-}
-
-
-/* Positioniert die Bildlegende
-   am unteren Rand des Fotos. */
-
-.galerie-foto figcaption {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-
-    padding: 0.5rem 1rem;
-
-    color: var(--white);
-    background-color: var(--primary);
-    text-align: center;
 }
 
 /* Textbereich */
