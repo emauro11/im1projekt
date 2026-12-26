@@ -933,16 +933,16 @@ header nav a.active {
 
 /* ÜBER MICH */
 
-/* Anordnung des Textes und der Fotogalerie */
-
-/* Erstellt zwei gleich breite Spalten:
-   links die Fotogalerie, rechts den Text. */
+/* Erstellt zwei gleich breite Spalten.
+   Links befindet sich die Fotogalerie,
+   rechts der Text mit den Fakten. */
 
 #ueber-mich {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    align-items: center;
-    gap: 4.5rem;
+    align-items: start;
+    align-content: start;
+    column-gap: 4.5rem;
 
     min-height: 100vh;
     padding: 2rem 7.5rem;
@@ -950,10 +950,29 @@ header nav a.active {
     background-color: var(--bg-color-2);
 }
 
-/* Fotogalerie */
 
-/* Erstellt eine Galerie mit zwei Spalten
-   und drei Zeilen. */
+/* ABSCHNITTSTITEL */
+
+/* Die Überschriften erstrecken sich
+   über beide Spalten. */
+
+#ueber-mich > .section-label,
+#ueber-mich > h2 {
+    grid-column: 1 / -1;
+}
+
+
+/* Abstand zwischen Titel und Inhalt. */
+
+#ueber-mich > h2 {
+    margin-bottom: 1.25rem;
+}
+
+
+/* FOTOGALERIE */
+
+/* Ordnet die fünf Fotos in zwei Spalten
+   und drei Zeilen an. */
 
 .fotogalerie {
     display: grid;
@@ -969,9 +988,10 @@ header nav a.active {
     grid-column: span 2;
 }
 
-/* Galerie-Fotos und Bildlegenden */
 
-/* Dient als Bezugselement für die Bildlegende. */
+/* GALERIE-FOTOS */
+
+/* Rundet die Ecken der Fotos ab. */
 
 .galerie-foto {
     margin: 0;
@@ -980,7 +1000,7 @@ header nav a.active {
 }
 
 
-/* Die Bilder füllen die gesamte Fläche,
+/* Die Fotos füllen die gesamte Fläche,
    ohne verzerrt zu werden. */
 
 .galerie-foto img {
@@ -996,10 +1016,11 @@ header nav a.active {
     aspect-ratio: 600 / 340;
 }
 
-/* Textbereich */
 
-/* Ordnet die Überschriften, Absätze
-   und Fakten untereinander an. */
+/* TEXTBEREICH */
+
+/* Ordnet die Textabsätze und Fakten
+   untereinander an. */
 
 .ueber-mich-text {
     display: flex;
@@ -1010,15 +1031,16 @@ header nav a.active {
 
 /* Richtet die persönlichen Texte im Blocksatz aus. */
 
-.ueber-mich-text > p:not(.section-label) {
+.ueber-mich-text > p {
     text-align: justify;
     hyphens: auto;
 }
 
-/* Fakten und Detail-Boxen */
 
-/* Ordnet die vier Fakten
-   in zwei Spalten und zwei Zeilen an. */
+/* FAKTEN UND DETAIL-BOXEN */
+
+/* Ordnet die vier Fakten in zwei Spalten
+   und zwei Zeilen an. */
 
 .fakten {
     display: grid;
