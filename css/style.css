@@ -935,14 +935,124 @@ header nav a.active {
 
 /* Anordnung des Textes und der Fotogalerie */
 
+/* Erstellt zwei gleich breite Spalten:
+   links die Fotogalerie, rechts den Text. */
+
+#ueber-mich {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 4.5rem;
+
+    min-height: 100vh;
+    padding: 2rem 7.5rem;
+
+    background-color: var(--bg-color-2);
+}
+
 /* Fotogalerie */
+
+/* Erstellt eine Galerie mit zwei Spalten
+   und drei Zeilen. */
+
+.fotogalerie {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+
+
+/* Das erste Foto erstreckt sich
+   über beide Spalten. */
+
+.galerie-foto:first-child {
+    grid-column: span 2;
+}
 
 /* Galerie-Fotos und Bildlegenden */
 
+/* Dient als Bezugselement für die Bildlegende. */
+
+.galerie-foto {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 1.125rem;
+}
+
+
+/* Die Bilder füllen die gesamte Fläche,
+   ohne verzerrt zu werden. */
+
+.galerie-foto img {
+    width: 100%;
+    aspect-ratio: 290 / 260;
+    object-fit: cover;
+}
+
+
+/* Seitenverhältnis des ersten, breiteren Fotos. */
+
+.galerie-foto:first-child img {
+    aspect-ratio: 600 / 340;
+}
+
+
+/* Positioniert die Bildlegende
+   am unteren Rand des Fotos. */
+
+.galerie-foto figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    padding: 0.5rem 1rem;
+
+    color: var(--white);
+    background-color: var(--primary);
+    text-align: center;
+}
+
 /* Textbereich */
+
+/* Ordnet die Überschriften, Absätze
+   und Fakten untereinander an. */
+
+.ueber-mich-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+
+/* Richtet die persönlichen Texte im Blocksatz aus. */
+
+.ueber-mich-text > p:not(.section-label) {
+    text-align: justify;
+    hyphens: auto;
+}
 
 /* Fakten und Detail-Boxen */
 
+/* Ordnet die vier Fakten
+   in zwei Spalten und zwei Zeilen an. */
+
+.fakten {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+
+
+/* Übernimmt die Gestaltung der Detail-Boxen
+   von der Startseite und passt die Breite
+   und die Abstände an das Grid an. */
+
+.fakten .detail-box {
+    max-width: none;
+    margin-top: 0;
+}
 
 /* IMPRESSUM */
 
