@@ -1178,7 +1178,6 @@ header nav a.active {
    FOOTER
    ========================================= */
 
-
 /* HINTERGRUND */
 
 /* Der Hintergrund entspricht dem
@@ -1186,6 +1185,14 @@ header nav a.active {
 
 footer {
     background-color: var(--bg-color-2);
+}
+
+
+/* Passt den Footer-Hintergrund
+   an den Impressum-Abschnitt an. */
+
+.footer-impressum {
+    background-color: var(--bg-color-1);
 }
 
 
