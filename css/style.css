@@ -1165,7 +1165,7 @@ header nav a.active {
 
 #kontaktformular {
     display: grid;
-    grid-template-columns: 7fr 8fr;
+    grid-template-columns: 2fr 3fr;
     align-items: center;
     gap: 4.5rem;
 
@@ -1206,9 +1206,8 @@ header nav a.active {
 .contact-form {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 1.5rem 1.25rem;
-
-    padding: 3rem;
+    gap: 1.25rem;
+    padding: 2rem;
 
     background-color: var(--box-color);
     border: 0.125rem solid var(--accent);
@@ -1267,16 +1266,14 @@ header nav a.active {
 /* EINZEILIGE EINGABEFELDER */
 
 .formularfeld input {
-    height: 4.25rem;
+    height: 3.75rem;
 }
 
 
 /* MEHRZEILIGES EINGABEFELD */
 
-/* Das Textfeld kann vertikal vergrössert werden. */
-
 .formularfeld textarea {
-    min-height: 12.5rem;
+    min-height: 9rem;
     resize: vertical;
 }
 
