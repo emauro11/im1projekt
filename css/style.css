@@ -426,7 +426,8 @@ header nav a.active {
 
 /* Gestaltet den Ankerlink als abgerundeten Button. */
 
-.hero-link {
+.hero-link,
+.button {
     display: flex;
     align-items: center;
     gap: 0.875rem;
@@ -465,7 +466,9 @@ header nav a.active {
 /* HOVER-ZUSTAND */
 
 .hero-link:hover,
-.hero-link:focus-visible {
+.hero-link:focus-visible,
+.button:hover,
+.button:focus-visible {
     background-color: var(--white);
     color: var(--primary);
     box-shadow: 0 0 0 0.25rem var(--primary);
@@ -1154,18 +1157,160 @@ header nav a.active {
    KONTAKT – kontakt.html
    ========================================= */
 
-
 /* KONTAKT */
 
-/* Anordnung des Textes und des Formulars */
+/* Ordnet den Text und das Kontaktformular
+   in zwei unterschiedlich breiten Spalten an.
+   Beide Bereiche werden vertikal zentriert. */
 
-/* Textbereich */
+#kontaktformular {
+    display: grid;
+    grid-template-columns: 7fr 8fr;
+    align-items: center;
+    gap: 4.5rem;
 
-/* Kontaktformular */
+    min-height: 100vh;
+    padding: 2rem 7.5rem;
 
-/* Formularfelder */
+    background-color: var(--bg-color-2);
+}
 
-/* Absende-Button */
+/* TEXTBEREICH */
+
+/* Ordnet die Überschriften und Textabsätze
+   untereinander an. */
+
+.kontakt-text {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Abstand zwischen Eyebrow und Hauptüberschrift. */
+
+.kontakt-text .section-label {
+    margin-bottom: 0.75rem;
+}
+
+/* Abstand zwischen Überschrift und Textabsätzen. */
+
+.kontakt-text h2,
+.kontakt-text p:not(.section-label):not(:last-child) {
+    margin-bottom: 1.75rem;
+}
+
+/* KONTAKTFORMULAR */
+
+/* Erstellt ein Grid mit zwei gleich breiten Spalten.
+   Name und E-Mail stehen nebeneinander. */
+
+.contact-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem 1.25rem;
+
+    padding: 3rem;
+
+    background-color: var(--box-color);
+    border: 0.125rem solid var(--accent);
+    border-radius: 1.5rem;
+}
+
+
+/* Betreff und Nachricht erstrecken sich
+   über beide Spalten. */
+
+.contact-form .formularfeld:nth-child(n+3) {
+    grid-column: 1 / -1;
+}
+
+/* FORMULARFELDER */
+
+/* Ordnet Label und Eingabefeld untereinander an. */
+
+.formularfeld {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    min-width: 0;
+}
+
+
+/* LABEL */
+
+/* Verwendet den Textstil Heading 6. */
+
+.formularfeld label {
+    font: var(--f-h6);
+    letter-spacing: var(--letter-spacing-h6);
+    text-transform: var(--text-transform-h6);
+}
+
+
+/* EINGABEFELDER */
+
+/* Gemeinsame Gestaltung der einzeiligen
+   und mehrzeiligen Eingabefelder. */
+
+.formularfeld input,
+.formularfeld textarea {
+    width: 100%;
+    padding: 1.125rem 1.5rem;
+
+    color: var(--text-color);
+    background-color: var(--bg-color-2);
+
+    border: 0.125rem solid var(--theme-accent);
+    border-radius: 1rem;
+}
+
+
+/* EINZEILIGE EINGABEFELDER */
+
+.formularfeld input {
+    height: 4.25rem;
+}
+
+
+/* MEHRZEILIGES EINGABEFELD */
+
+/* Das Textfeld kann vertikal vergrössert werden. */
+
+.formularfeld textarea {
+    min-height: 12.5rem;
+    resize: vertical;
+}
+
+
+/* PLATZHALTER */
+
+.formularfeld input::placeholder,
+.formularfeld textarea::placeholder {
+    color: var(--text-color);
+    opacity: 1;
+}
+
+
+/* FOKUS-ZUSTAND */
+
+/* Hebt das aktuell ausgewählte Eingabefeld hervor. */
+
+.formularfeld input:focus,
+.formularfeld textarea:focus {
+    outline: 0.25rem solid var(--ring-color);
+}
+
+/* ABSENDE-BUTTON */
+
+/* Übernimmt die gemeinsame Button-Gestaltung
+   und richtet den Button rechts aus. */
+
+.contact-form .button {
+    grid-column: 1 / -1;
+    justify-self: end;
+
+    margin-top: 0.5rem;
+    cursor: pointer;
+}
 
 
 /* BESTÄTIGUNGSNACHRICHT */
