@@ -269,56 +269,51 @@
              impressum-box: Individuelle Gestaltung der
              grösseren Impressum-Box.
 
-             Beide Klassen werden durch ein Leerzeichen getrennt. -->
+             Beide Klassen werden durch ein Leerzeichen getrennt.
+
+             Die Angaben und der Hinweis werden später
+             mit Flexbox nebeneinander angeordnet. -->
 
         <div class="detail-box impressum-box">
 
 
-            <!-- Gemeinsamer Container für die Adresse
-                 und die Kontaktangaben.
+            <!-- LINKE SPALTE -->
 
-                 Die beiden Bereiche werden später
-                 mit Flexbox nebeneinander angeordnet. -->
+            <!-- Gemeinsamer Container für die Adresse
+                 und die Kontaktangaben. -->
 
             <div class="impressum-angaben">
 
+                <h3>Verantwortlich für den Inhalt</h3>
 
-                <!-- VERANTWORTLICH -->
+                <!-- address ist ein semantisches HTML-Element
+                     für Kontaktinformationen.
 
-                <div>
+                     br (break) erzeugt einen Zeilenumbruch. -->
 
-                    <h3>Verantwortlich für den Inhalt</h3>
-
-                    <!-- address ist ein semantisches HTML-Element
-                         für Kontaktinformationen.
-
-                         br erzeugt einen Zeilenumbruch. -->
-
-                    <address>
-                        Emilie Mauron<br>
-                        Holzikofenweg 8<br>
-                        3007 Bern<br>
-                        Schweiz
-                    </address>
-
-                </div>
+                <address>
+                    Emilie Mauron<br>
+                    Holzikofenweg 8<br>
+                    3007 Bern<br>
+                    Schweiz
+                </address>
 
 
                 <!-- KONTAKTANGABEN -->
 
-                <div>
+                <!-- Die E-Mail-Adresse steht unterhalb
+                     der postalischen Adresse. -->
 
-                    <p>emilie.mauron@students.fhgr.ch</p>
-
-
-                </div>
+                <p>emilie.mauron@students.fhgr.ch</p>
 
             </div>
 
 
+            <!-- RECHTE SPALTE -->
+
             <!-- Hinweis zum Schulprojekt.
-                 Wird später mit CSS kursiv und zentriert
-                 dargestellt. -->
+                 Wird später mit CSS kursiv dargestellt
+                 und neben den Angaben positioniert. -->
 
             <p class="impressum-hinweis">
                 Diese Website ist ein persönliches Schulprojekt
@@ -332,8 +327,6 @@
         </div>
 
     </section>
-
-
 
 </main>
 
