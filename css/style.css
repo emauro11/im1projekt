@@ -1312,8 +1312,67 @@ header nav a.active {
 
 /* BESTÄTIGUNGSNACHRICHT */
 
-/* Gestaltung der Bestätigung nach dem
-   Absenden des Kontaktformulars */
+/* Das Dialogfenster bedeckt den gesamten Bildschirm.
+   Die Hintergrund- und Textfarbe passen sich
+   dem jeweiligen Farbmodus an. */
+
+#bestaetigung {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    max-width: none;
+    max-height: none;
+
+    margin: 0;
+    padding: 0;
+    border: none;
+
+    background-color: var(--bg-color-2);
+    color: var(--text-color);
+}
+
+/* ANORDNUNG */
+
+/* Ordnet den Inhalt und die Waldgrafik
+   bei geöffnetem Dialog untereinander an. */
+
+#bestaetigung[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+/* TEXTBEREICH */
+
+/* Zentriert die Texte horizontal und vertikal
+   im verfügbaren Bereich oberhalb der Waldgrafik. */
+
+.bestaetigung-text {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 1rem;
+    padding: 2rem 7.5rem;
+
+    text-align: center;
+}
+
+/* WALDGRAFIK */
+
+/* Verwendet die bestehende Waldgrafik
+   und verhindert deren Verkleinerung. */
+
+#bestaetigung .footer-forest {
+    flex-shrink: 0;
+}
+
+
 
 
 /* =========================================
