@@ -1060,13 +1060,94 @@ header nav a.active {
 
 /* IMPRESSUM */
 
-/* Abschnittstitel */
+/* Definiert die Abstände und die Hintergrundfarbe
+   des Impressum-Abschnitts. */
 
-/* Impressum-Box */
+#impressum {
+    padding: 5.5rem 7.5rem 4.5rem;
+    background-color: var(--bg-color-1);
+}
 
-/* Angaben */
 
-/* Hinweis */
+/* ABSCHNITTSTITEL */
+
+#impressum .section-label {
+    margin-bottom: 0.75rem;
+}
+
+#impressum h2 {
+    margin-bottom: 1.75rem;
+}
+
+
+/* IMPRESSUM-BOX */
+
+/* Übernimmt die Gestaltung der Detail-Boxen.
+   Ordnet die Angaben und den Hinweis nebeneinander an. */
+
+.impressum-box {
+    max-width: none;
+    padding: 2rem 2.5rem;
+
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 4.5rem;
+}
+
+
+/* Beide Spalten erhalten die gleiche Breite. */
+
+.impressum-angaben,
+.impressum-hinweis {
+    flex: 1;
+}
+
+
+/* ANGABEN */
+
+/* Verwendet den Textstil Heading 5
+   ohne Grossbuchstaben und Zeichenabstand. */
+
+.impressum-angaben h3 {
+    font: var(--f-h5);
+    text-transform: none;
+    letter-spacing: normal;
+    margin-bottom: 0.25rem;
+}
+
+
+/* Entfernt die standardmässige Kursivschrift
+   des address-Elements. */
+
+.impressum-angaben address {
+    font-style: normal;
+}
+
+
+/* Verwendet die normale Absatzschrift
+   anstelle des Textstils der Detail-Boxen. */
+
+.impressum-box p:first-of-type {
+    font: var(--f-paragraph);
+}
+
+
+/* Abstand zwischen Adresse und E-Mail-Adresse. */
+
+.impressum-angaben p {
+    margin-top: 0.75rem;
+}
+
+
+/* HINWEIS */
+
+/* Stellt den Hinweis kursiv und im Blocksatz dar. */
+
+#impressum .impressum-hinweis {
+    font-style: italic;
+    text-align: justify;
+    hyphens: auto;
+}
 
 
 /* =========================================
