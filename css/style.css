@@ -1363,6 +1363,15 @@ header nav a.active {
     text-align: center;
 }
 
+/* ÜBERSCHRIFT */
+
+/* Die Farbe der Überschrift passt sich
+   dem jeweiligen Farbmodus an. */
+
+#bestaetigung-titel {
+    color: var(--theme-accent);
+}
+
 /* WALDGRAFIK */
 
 /* Verwendet die bestehende Waldgrafik
@@ -1371,9 +1380,6 @@ header nav a.active {
 #bestaetigung .footer-forest {
     flex-shrink: 0;
 }
-
-
-
 
 /* =========================================
    FOOTER
