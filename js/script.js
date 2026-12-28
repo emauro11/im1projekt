@@ -12,15 +12,23 @@ function setTheme(theme) {
 
         // Aktiviert den Dark-Mode.
         html.setAttribute("data-theme", "dark");
-        themeIcon.src = "img/svg/darkmode/sonne-d.svg";
-        themeIcon.alt = "Sonne";
+
+        // Ändert das Icon, falls es vorhanden ist.
+        if (themeIcon) {
+            themeIcon.src = "img/svg/darkmode/sonne-d.svg";
+            themeIcon.alt = "Sonne";
+        }
 
     } else {
 
         // Aktiviert den Light-Mode.
         html.removeAttribute("data-theme");
-        themeIcon.src = "img/svg/lightmode/mond-l.svg";
-        themeIcon.alt = "Mond";
+
+        // Ändert das Icon, falls es vorhanden ist.
+        if (themeIcon) {
+            themeIcon.src = "img/svg/lightmode/mond-l.svg";
+            themeIcon.alt = "Mond";
+        }
 
     }
 
@@ -36,13 +44,18 @@ if (savedTheme === "dark") {
     setTheme("dark");
 }
 
-// Wechselt das Farbschema beim Klick auf den Button.
-themeToggle.addEventListener("click", function() {
+// Prüft, ob der Button auf der Seite vorhanden ist.
+if (themeToggle) {
 
-    if (html.getAttribute("data-theme") === "dark") {
-        setTheme("light");
-    } else {
-        setTheme("dark");
-    }
+    // Wechselt das Farbschema beim Klick auf den Button.
+    themeToggle.addEventListener("click", function() {
 
-});
+        if (html.getAttribute("data-theme") === "dark") {
+            setTheme("light");
+        } else {
+            setTheme("dark");
+        }
+
+    });
+
+}
