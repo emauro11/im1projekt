@@ -1483,15 +1483,17 @@ footer {
    RESPONSIVE DESIGN
    ========================================= */
 
-/* Anpassungen für kleinere Bildschirmgrössen
-   mithilfe von Media Queries. */
+/* Anpassungen für die mobile Ansicht.
+   Die folgenden Regeln gelten bei einer
+   Bildschirmbreite von maximal 640px. */
 
 @media (max-width: 640px) {
 
+    /* =========================================
+       CSS-VARIABLEN
+       ========================================= */
 
-    /* CSS-VARIABLEN */
-
-    /* Anpassung der Textstile für die mobile Ansicht. */
+    /* Anpassung der Textstile gemäss Figma. */
 
     :root {
         --f-h1: italic 900 3.75rem/95% var(--font-main);
@@ -1502,19 +1504,63 @@ footer {
         --f-paragraph: 400 1.0625rem/155% var(--font-main);
     }
 
-    /* HEADER UND NAVIGATION */
 
-    /* Passt die Abstände des Headers
-       an die mobile Ansicht an. */
+    /* =========================================
+       ALLGEMEINE GESTALTUNG
+       ========================================= */
+
+    /* Einheitliche Innenabstände für die
+       verschiedenen Inhaltsabschnitte.
+
+       Die Höhe richtet sich nach dem Inhalt
+       und nicht mehr nach der Bildschirmhöhe. */
+
+    #technische-daten,
+    #im-einsatz,
+    #anatomie,
+    #ueber-mich,
+    #impressum,
+    #kontaktformular {
+        min-height: auto;
+        padding: 3.5rem 1.5rem 4rem;
+        scroll-margin-top: 4.5rem;
+    }
+
+    /* Abstände zwischen den Abschnittstiteln
+       und den jeweiligen Inhalten. */
+
+    #im-einsatz h2,
+    #anatomie h2,
+    #impressum h2,
+    #ueber-mich > h2 {
+        margin-bottom: 1.5rem;
+    }
+
+    #im-einsatz .section-label,
+    #anatomie .section-label,
+    #impressum .section-label,
+    #ueber-mich > .section-label,
+    .kontakt-text .section-label {
+        margin-bottom: 0.5rem;
+    }
+
+
+    /* =========================================
+       HEADER UND NAVIGATION
+       ========================================= */
+
+    /* Passt die Abstände des Headers an.
+       Der Header bleibt beim Scrollen sichtbar. */
 
     header {
         height: 4.5rem;
         padding: 0.875rem 1.5rem;
-        gap: 0.75rem;
-        position: relative;
+        gap: 0.5rem;
+
+        position: sticky;
+        top: 0;
         z-index: 10;
     }
-
 
     /* LIGHT-/DARK-MODE-BUTTON */
 
@@ -1522,10 +1568,7 @@ footer {
 
     #theme-toggle {
         margin-left: auto;
-        width: 2.75rem;
-        height: 2.75rem;
     }
-
 
     /* MENÜ-BUTTON */
 
@@ -1538,23 +1581,38 @@ footer {
         align-items: center;
         gap: 0.3125rem;
 
-        width: 2rem;
+        width: 2.75rem;
         height: 2.75rem;
+        flex-shrink: 0;
 
         background: none;
         border: none;
         cursor: pointer;
     }
 
-
     /* Erstellt die drei Linien des Hamburger-Menüs. */
 
     #menu-toggle span {
         width: 1.5rem;
         height: 0.1875rem;
-        background-color: var(--theme-accent);
+        background-color: var(--text-color);
+        transition: transform 0.2s;
     }
 
+    /* Verwandelt das Hamburger-Menü beim Öffnen
+       in ein Schliessen-Symbol (X). */
+
+    #menu-toggle[aria-expanded="true"] span:first-child {
+        transform: translateY(0.5rem) rotate(45deg);
+    }
+
+    #menu-toggle[aria-expanded="true"] span:nth-child(2) {
+        opacity: 0;
+    }
+
+    #menu-toggle[aria-expanded="true"] span:last-child {
+        transform: translateY(-0.5rem) rotate(-45deg);
+    }
 
     /* MOBILE NAVIGATION */
 
@@ -1572,12 +1630,13 @@ footer {
         left: 0;
         right: 0;
 
+        height: calc(100dvh - 4.5rem);
         margin-left: 0;
-        padding: 1.25rem 1.5rem;
+        padding: 0.5rem 1.5rem 0;
 
         background-color: var(--bg-color-1);
+        overflow-y: auto;
     }
-
 
     /* Zeigt die Navigation an, wenn das Menü geöffnet ist. */
 
@@ -1585,16 +1644,43 @@ footer {
         display: flex;
     }
 
-
     /* NAVIGATIONSLINKS */
 
     header nav a {
         padding: 0.875rem 0;
     }
 
+    /* Dekorative Waldgrafik am unteren Rand
+       der geöffneten Navigation. */
+
+    header nav::after {
+        content: "";
+        height: 9.375rem;
+        flex-shrink: 0;
+        margin: auto -1.5rem 0;
+
+        background-color: var(--footer-bg);
+        mask-image: url("../img/tannen.png");
+        mask-repeat: no-repeat;
+        mask-size: 100% 100%;
+    }
+
+    /* Verhindert das Scrollen der Seite,
+       solange das Menü geöffnet ist. */
+
+    body:has(header nav.open) {
+        overflow: hidden;
+    }
+
+    body:has(header nav.open) main,
+    body:has(header nav.open) footer {
+        visibility: hidden;
+    }
+
+
     /* =========================================
-   HERO-SECTION
-   ========================================= */
+       HERO-SECTION
+       ========================================= */
 
     /* Passt die Höhe und die Abstände
        an die mobile Ansicht an. */
@@ -1602,25 +1688,26 @@ footer {
     .hero {
         min-height: 35rem;
         justify-content: flex-start;
-        gap: 1.75rem;
-        padding: 5.25rem 1.5rem 0;
+        gap: 2rem;
+        padding: 7.5rem 1.5rem 0;
     }
 
+    /* Individuelle Abstände für die Startseite
+       mit dem zweizeiligen Hero-Titel. */
+
+    .hero:has(h1 br) {
+        padding-top: 5.25rem;
+        gap: 1.75rem;
+    }
 
     /* HERO-TITEL */
 
-    /* Verkleinert den Textschatten
-       für die mobile Ansicht. */
-
     .hero h1 {
+        font-size: clamp(2.75rem, 15vw, 3.75rem);
         text-shadow: 0.25rem 0.25rem 0 var(--theme-accent);
     }
 
-
     /* BERGE */
-
-    /* Positioniert die Berge am unteren Rand
-       der Hero-Section. */
 
     .hero::before {
         top: auto;
@@ -1629,34 +1716,400 @@ footer {
         mask-size: 100% 100%;
     }
 
-
     /* SCHNEEFLOCKEN */
-
-    /* Passt die Höhe der Schneeflocken
-       an die mobile Ansicht an. */
 
     .hero::after {
         height: 13rem;
     }
 
-
     /* HERO-LINK */
-
-    /* Verkleinert den Button
-       und die Abstände für die mobile Ansicht. */
 
     .hero-link {
         gap: 0.75rem;
         padding: 1.125rem 1.5rem;
+        max-width: 100%;
     }
-
 
     /* PFEIL */
 
     .hero-link img {
         width: 1.5rem;
         height: 1.5rem;
+        flex-shrink: 0;
     }
 
+
+    /* =========================================
+       HOME – index.html
+       ========================================= */
+
+    /* TECHNISCHE DATEN */
+
+    /* Ordnet den Titel, die Ski-Abbildung
+       und die Detail-Boxen in einer Spalte an. */
+
+    .ski-details {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+
+    /* Die beiden Spalten-Container erzeugen
+       keine eigenen Layout-Boxen mehr.
+
+       Dadurch können ihre Inhalte direkt
+       im gemeinsamen Grid angeordnet werden. */
+
+    .ski-details-left,
+    .ski-details-right {
+        display: contents;
+    }
+
+    /* ABSCHNITTSTITEL */
+
+    #technische-daten .section-label {
+        margin-bottom: 0;
+    }
+
+    #technische-daten h2 {
+        margin-bottom: 2.25rem;
+        white-space: normal;
+    }
+
+    /* SKI-ABBILDUNGEN */
+
+    /* Positioniert den Ski in der dritten Zeile,
+       direkt nach den beiden Überschriften. */
+
+    .ski-img {
+        grid-column: 1;
+        grid-row: 3;
+        justify-self: center;
+
+        width: 100%;
+        max-width: 15rem;
+        height: auto;
+        max-height: none;
+        aspect-ratio: 360 / 820;
+
+        margin: 1rem 0;
+    }
+
+    /* DETAIL-BOXEN */
+
+    /* Die Boxen nutzen die gesamte verfügbare
+       Breite und passen ihre Höhe dem Inhalt an. */
+
+    .detail-box {
+        max-width: none;
+        min-height: 5rem;
+        padding: 0.875rem 1.25rem 0.75rem;
+    }
+
+    /* Der Abstand wird bereits durch gap definiert. */
+
+    .detail-box + .detail-box {
+        margin-top: 0;
+    }
+
+
+    /* IM EINSATZ */
+
+    /* Ordnet die drei Terrain-Karten
+       untereinander statt nebeneinander an. */
+
+    .terrain-cards {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .terrain-card {
+        padding: 0.5rem 0.5rem 1.125rem;
+        gap: 0.5rem;
+    }
+
+    /* VIDEOS */
+
+    .terrain-card video {
+        margin-bottom: 0.375rem;
+    }
+
+    /* TERRAIN-TAGS */
+
+    .terrain-card h3 {
+        margin: 0 0.625rem;
+    }
+
+    /* KARTENTEXTE */
+
+    .terrain-card p {
+        padding: 0 0.625rem;
+    }
+
+
+    /* ANATOMIE */
+
+    /* Passt die Innenabstände der Anatomie-Karte an. */
+
+    .anatomie-card {
+        padding: 1.75rem 1.125rem;
+        gap: 1.75rem;
+    }
+
+    /* Verkleinert die Nummerierungen auf dem Ski. */
+
+    .ski-number {
+        width: 2.25rem;
+        height: 2.25rem;
+        font-size: 1.2rem;
+        border-width: 0.1875rem;
+    }
+
+    /* Ordnet die vier Beschreibungen
+       in einer einzigen Spalte an. */
+
+    .anatomie-details {
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+        padding-top: 0;
+        border-top: none;
+    }
+
+    .anatomie-detail {
+        gap: 0.375rem;
+    }
+
+
+    /* =========================================
+       ÜBER MICH – uebermich.html
+       ========================================= */
+
+    /* Ordnet alle Inhalte in einer Spalte an. */
+
+    #ueber-mich {
+        grid-template-columns: 1fr;
+        column-gap: 0;
+    }
+
+    /* TEXTBEREICH */
+
+    /* Positioniert den Text vor der Fotogalerie. */
+
+    .ueber-mich-text {
+        grid-column: 1;
+        grid-row: 3;
+    }
+
+    /* FAKTEN */
+
+    /* Ordnet die vier Detail-Boxen untereinander an. */
+
+    .fakten {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+        margin-top: 0.25rem;
+    }
+
+    /* FOTOGALERIE */
+
+    /* Positioniert die Galerie nach dem Text
+       und ordnet die Fotos untereinander an. */
+
+    .fotogalerie {
+        grid-column: 1;
+        grid-row: 4;
+
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        margin-top: 1.5rem;
+    }
+
+    /* Das erste Foto benötigt keine zwei Spalten mehr. */
+
+    .galerie-foto:first-child {
+        grid-column: 1;
+    }
+
+    /* Passt die Reihenfolge der Fotos
+       an das mobile Figma-Design an. */
+
+    .galerie-foto:nth-child(2) {
+        grid-column: 1;
+        grid-row: 3;
+    }
+
+    .galerie-foto:nth-child(3) {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    /* Alle Fotos erhalten das gleiche Seitenverhältnis. */
+
+    .galerie-foto img,
+    .galerie-foto:first-child img {
+        aspect-ratio: 354 / 280;
+    }
+
+
+    /* =========================================
+       IMPRESSUM
+       ========================================= */
+
+    /* Ordnet die Angaben und den Hinweis
+       untereinander statt nebeneinander an. */
+
+    .impressum-box {
+        flex-direction: column;
+        gap: 1.5rem;
+        padding: 1.5rem 1.25rem;
+    }
+
+    .impressum-angaben,
+    .impressum-hinweis {
+        flex: none;
+        width: 100%;
+        overflow-wrap: anywhere;
+    }
+
+    /* Passt die Schriftgrösse der Überschrift an. */
+
+    .impressum-angaben h3 {
+        font-size: 1.125rem;
+    }
+
+    /* Entfernt den zusätzlichen Zeilenumbruch,
+       der nur für die Desktop-Ansicht benötigt wird. */
+
+    .impressum-hinweis br {
+        display: none;
+    }
+
+
+    /* =========================================
+       KONTAKT – kontakt.html
+       ========================================= */
+
+    /* Positioniert den Text oberhalb des Formulars. */
+
+    #kontaktformular {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    /* TEXTBEREICH */
+
+    .kontakt-text h2 {
+        margin-bottom: 1.5rem;
+    }
+
+    .kontakt-text p:not(.section-label):not(:last-child) {
+        margin-bottom: 1.25rem;
+    }
+
+    /* KONTAKTFORMULAR */
+
+    /* Ordnet alle Formularfelder untereinander an. */
+
+    .contact-form {
+        grid-template-columns: 1fr;
+        padding: 1.5rem 1.25rem;
+    }
+
+    /* EINGABEFELDER */
+
+    .formularfeld input,
+    .formularfeld textarea {
+        padding: 1.125rem 1rem;
+    }
+
+    .formularfeld input {
+        height: 4.25rem;
+    }
+
+    .formularfeld textarea {
+        min-height: 12.5rem;
+    }
+
+    /* ABSENDE-BUTTON */
+
+    /* Der Button nutzt die gesamte verfügbare Breite. */
+
+    .contact-form .button {
+        justify-self: stretch;
+        justify-content: center;
+        text-align: center;
+        padding: 1rem 1.25rem;
+        margin-top: 0.25rem;
+    }
+
+
+    /* =========================================
+       BESTÄTIGUNGSSEITE
+       ========================================= */
+
+    /* Passt die Höhe an den sichtbaren
+       Bildschirmbereich des Mobilgeräts an. */
+
+    #bestaetigung {
+        min-height: 100dvh;
+    }
+
+    .bestaetigung-text {
+        padding: 2rem 1.5rem;
+        gap: 0.75rem;
+    }
+
+    #bestaetigung .hero-link {
+        justify-content: center;
+        text-align: center;
+    }
+
+    #bestaetigung .footer-forest {
+        height: 9.375rem;
+    }
+
+
+    /* =========================================
+       FOOTER
+       ========================================= */
+
+    /* Passt die Höhe der Waldgrafik an. */
+
+    .footer-forest {
+        height: 7.5rem;
+        aspect-ratio: auto;
+    }
+
+    /* FOOTER-INHALT */
+
+    .footer-content {
+        padding: 2.5rem 1.5rem 2rem;
+        gap: 1.5rem;
+    }
+
+    /* Ordnet das Logo und die Navigation
+       untereinander an. */
+
+    .footer-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.25rem;
+    }
+
+    /* FOOTER-NAVIGATION */
+
+    .footer-nav ul {
+        flex-wrap: wrap;
+        gap: 1.5rem;
+    }
+
+    /* Copyright und Impressum bleiben nebeneinander,
+       sofern genügend Platz vorhanden ist. */
+
+    .footer-bottom {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        padding-top: 1.25rem;
+    }
 
 }
