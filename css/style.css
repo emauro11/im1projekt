@@ -1592,5 +1592,71 @@ footer {
         padding: 0.875rem 0;
     }
 
+    /* =========================================
+   HERO-SECTION
+   ========================================= */
+
+    /* Passt die Höhe und die Abstände
+       an die mobile Ansicht an. */
+
+    .hero {
+        min-height: 35rem;
+        justify-content: flex-start;
+        gap: 1.75rem;
+        padding: 5.25rem 1.5rem 0;
+    }
+
+
+    /* HERO-TITEL */
+
+    /* Verkleinert den Textschatten
+       für die mobile Ansicht. */
+
+    .hero h1 {
+        text-shadow: 0.25rem 0.25rem 0 var(--theme-accent);
+    }
+
+
+    /* BERGE */
+
+    /* Positioniert die Berge am unteren Rand
+       der Hero-Section. */
+
+    .hero::before {
+        top: auto;
+        bottom: 0;
+        height: 24.375rem;
+        mask-size: 100% 100%;
+    }
+
+
+    /* SCHNEEFLOCKEN */
+
+    /* Passt die Höhe der Schneeflocken
+       an die mobile Ansicht an. */
+
+    .hero::after {
+        height: 13rem;
+    }
+
+
+    /* HERO-LINK */
+
+    /* Verkleinert den Button
+       und die Abstände für die mobile Ansicht. */
+
+    .hero-link {
+        gap: 0.75rem;
+        padding: 1.125rem 1.5rem;
+    }
+
+
+    /* PFEIL */
+
+    .hero-link img {
+        width: 1.5rem;
+        height: 1.5rem;
+    }
+
 
 }
