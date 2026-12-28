@@ -142,22 +142,20 @@
         </div>
 
 
-        <!-- KONTAKTFORMULAR -->
-
         <!-- Das Formular basiert auf der Unterrichtsübung
-             "10-project-museum".
+        "10-project-museum".
 
-             form: Semantisches HTML-Element für ein Formular.
+        form: Semantisches HTML-Element für ein Formular.
 
-             method="post": Die eingegebenen Daten werden
-             bei einer normalen Übermittlung nicht in der
-             URL angezeigt.
+        action: Definiert die Seite, die nach dem
+        Absenden des Formulars aufgerufen wird.
 
-             Die tatsächliche Übermittlung wird später
-             mit JavaScript verhindert, da es sich um
-             ein Demonstrationsformular handelt. -->
+        method="get": Ruft die Bestätigungsseite auf.
 
-        <form class="contact-form" method="post">
+        Da es sich um ein Demonstrationsformular handelt,
+        wird keine Nachricht versendet. -->
+
+        <form action="formular-sent.html" class="contact-form" method="get">
 
 
             <!-- NAME -->
@@ -178,13 +176,11 @@
                 <!-- input: Einzeiliges Eingabefeld.
                      type="text": Ermöglicht die Eingabe von Text.
                      id: Eindeutige Identifikation des Elements.
-                     name: Bezeichnung des Feldes bei der Übermittlung.
                      placeholder: Beispieltext im leeren Eingabefeld.
                      required: Definiert das Feld als Pflichtfeld. -->
 
                 <input type="text"
                        id="name"
-                       name="name"
                        placeholder="Vor- und Nachname"
                        required>
 
@@ -196,14 +192,16 @@
             <div class="formularfeld">
 
                 <label for="email">E-Mail *</label>
+                
+                <!-- type="submit": Löst das Absenden des Formulars aus.
+                     Der Browser überprüft vorher die Pflichtfelder
+                     und das Format der E-Mail-Adresse.
 
-                <!-- type="email": Der Browser überprüft,
-                     ob die Eingabe dem Format einer
-                     E-Mail-Adresse entspricht. -->
+                     Anschliessend wird die Bestätigungsseite
+                     formular-sent.html aufgerufen. -->
 
                 <input type="email"
                        id="email"
-                       name="email"
                        placeholder="name@beispiel.ch"
                        required>
 
@@ -220,7 +218,6 @@
 
                 <input type="text"
                        id="betreff"
-                       name="betreff"
                        placeholder="Worum geht’s?">
 
             </div>
@@ -239,7 +236,6 @@
                      festgelegt. -->
 
                 <textarea id="nachricht"
-                          name="nachricht"
                           rows="5"
                           placeholder="Deine Nachricht an mich …"
                           required></textarea>
@@ -266,7 +262,7 @@
 
     </section>
 
-    
+
 </main>
 
 
