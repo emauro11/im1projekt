@@ -58,31 +58,33 @@ if (themeToggle) {
 
     });
 
-    /* MOBILE NAVIGATION */
+
+
+}
+
+/* MOBILE NAVIGATION */
 
 // Wählt den Menü-Button und die Navigation aus.
-    const menuToggle = document.querySelector("#menu-toggle");
-    const navigation = document.querySelector("header nav");
+const menuToggle = document.querySelector("#menu-toggle");
+const navigation = document.querySelector("header nav");
 
 // Prüft, ob die Elemente auf der Seite vorhanden sind.
-    if (menuToggle && navigation) {
+if (menuToggle && navigation) {
 
-        // Öffnet und schliesst das Menü beim Klick.
-        menuToggle.addEventListener("click", function() {
+    // Öffnet und schliesst das Menü beim Klick.
+    menuToggle.addEventListener("click", function() {
 
-            navigation.classList.toggle("open");
+        navigation.classList.toggle("open");
 
-            // Aktualisiert den Zustand des Menü-Buttons.
-            if (navigation.classList.contains("open")) {
-                menuToggle.setAttribute("aria-expanded", "true");
-                menuToggle.setAttribute("aria-label", "Menü schliessen");
-            } else {
-                menuToggle.setAttribute("aria-expanded", "false");
-                menuToggle.setAttribute("aria-label", "Menü öffnen");
-            }
+        // Aktualisiert den Zustand des Menü-Buttons.
+        if (navigation.classList.contains("open")) {
+            menuToggle.setAttribute("aria-expanded", "true");
+            menuToggle.setAttribute("aria-label", "Menü schliessen");
+        } else {
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Menü öffnen");
+        }
 
-        });
-
-    }
+    });
 
 }
